@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "materials-rag"
+version = "1.0.0"
+description = "MaterialsRAG: Hierarchical Canonical Literature Knowledge Graph & Precedent-Grounded Dataset Discovery (DVA v2)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.50.0",
+    "numpy>=1.24.0",
+    "networkx>=3.0",
+    "faiss-cpu>=1.7.4",
+    "pymupdf>=1.24.0",
+]
+
+[project.scripts]
+materials-rag = "materials_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

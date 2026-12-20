@@ -1,0 +1,31 @@
+{
+  "cleaned_titles": 1,
+  "merged_duplicates": {
+    "ds_0125": "ds_0044"
+  },
+  "dropped_models": [
+    [
+      "ds_0490",
+      "MACE-MP-0b2"
+    ],
+    [
+      "ds_0491",
+      "MACE-MP-0b2-medium"
+    ],
+    [
+      "ds_0530",
+      "MACE-MP-0"
+    ]
+  ],
+  "excluded_mentions": 0,
+  "final_datasets": 850,
+  "final_relations": 321,
+  "final_mentions": 1299,
+  "unique_papers": 416,
+  "graph_nodes": 2565,
+  "graph_edges": 7743,
+  "task_sim_edges": 1909,
+  "hierarchy_pairs": 321,
+  "embedding_tokens": 140814,
+  "elapsed_sec": 47.63
+}

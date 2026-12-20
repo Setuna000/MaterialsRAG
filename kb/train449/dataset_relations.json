@@ -1,0 +1,2570 @@
+[
+  {
+    "src_id": "ds_0032",
+    "src_title": "MD17@CCSD(T)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0008",
+    "dst_title": "MD17",
+    "evidence_note": "Explicitly stated as 'recalculation of MD17 trajectories using CCSD(T)'"
+  },
+  {
+    "src_id": "ds_0033",
+    "src_title": "MP trajectory (MPtrj)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Description states 'derived from the Materials Project'; disambiguation_note for ds_0001 explicitly lists 'MPtrj' as a subset requiring CHILD_OF linkage."
+  },
+  {
+    "src_id": "ds_0034",
+    "src_title": "sMPtrj",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0033",
+    "dst_title": "MP trajectory (MPtrj)",
+    "evidence_note": "INCOMING description states 'randomly sampled 10% subset of the MPtrj dataset'; source_hints list 'MPtrj'"
+  },
+  {
+    "src_id": "ds_0035",
+    "src_title": "MPF dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly described as 'a multifidelity variant of the Materials Project dataset'; source_hints and family_hint confirm provenance from Materials Project."
+  },
+  {
+    "src_id": "ds_0037",
+    "src_title": "JARVIS-DFT (dft_3d)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0002",
+    "dst_title": "JARVIS",
+    "evidence_note": "disambiguation_note for ds_0002 explicitly lists JARVIS-DFT as a subset to be linked via SUBSET_OF"
+  },
+  {
+    "src_id": "ds_0038",
+    "src_title": "qe-tb",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0002",
+    "dst_title": "JARVIS",
+    "evidence_note": "Explicitly sourced from JARVIS per family_hint and source_hints; evidence_quote places it in 'JARVIS-Leaderboard', and JARVIS disambiguation_note mandates subset linking for such cases."
+  },
+  {
+    "src_id": "ds_0044",
+    "src_title": "Materials Project v2023.11.1",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Disambiguation_note in ds_0001 explicitly lists 'MP v2023.11.1' as a snapshot requiring CHILD_OF linkage; evidence_quote confirms it is a time-bound retrieval from Materials Project."
+  },
+  {
+    "src_id": "ds_0045",
+    "src_title": "matbench_dielectric",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Disambiguation_note of ds_0005 explicitly lists 'matbench_dielectric' as a SUBSET_OF child; description and evidence_quote confirm it is a curated task subset within Matbench."
+  },
+  {
+    "src_id": "ds_0046",
+    "src_title": "Materials Project stable non-metals (Ehull=0)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING text explicitly states 'extracted from Materials Project' and 'selected based on energy above convex hull Ehull = 0'; ds_0001 is the canonical base MP entry."
+  },
+  {
+    "src_id": "ds_0047",
+    "src_title": "MP-DFPT (2018)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly states 'curated subset of 1,521 semiconducting inorganic crystals from the Materials Project' and 'same as the primitive structure obtained from the Material Project'"
+  },
+  {
+    "src_id": "ds_0055",
+    "src_title": "R2CID",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly listed in source_hints and evidence_quote as a core input source"
+  },
+  {
+    "src_id": "ds_0055",
+    "src_title": "R2CID",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0048",
+    "dst_title": "American Mineralogist Crystal Structure Database (AMCSD)",
+    "evidence_note": "Explicitly listed in source_hints and evidence_quote as a core input source"
+  },
+  {
+    "src_id": "ds_0055",
+    "src_title": "R2CID",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0010",
+    "dst_title": "GNoME",
+    "evidence_note": "Explicitly listed in source_hints and evidence_quote as a core input source"
+  },
+  {
+    "src_id": "ds_0060",
+    "src_title": "Li-containing oxides (Li-O compounds)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly extracted from Materials Project per evidence_quote"
+  },
+  {
+    "src_id": "ds_0061",
+    "src_title": "Fe/Mn-containing transition metal oxides (MP)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly extracted from Materials Project database per description and evidence_quote"
+  },
+  {
+    "src_id": "ds_0064",
+    "src_title": "Materials Project v2021",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING is explicitly described as 'a time-versioned snapshot of the Materials Project database' and cites 'MP 2021 version'; ds_0001 is the canonical base anchor per disambiguation_note."
+  },
+  {
+    "src_id": "ds_0065",
+    "src_title": "Mp_eform (Ef)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "Evidence_quote explicitly states 'Mp_eform (Ef) MP21'; ds_0064 has alias 'MP21'"
+  },
+  {
+    "src_id": "ds_0066",
+    "src_title": "MP_ehull (EHull)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "Evidence_quote states 'MP_ehull (EHull) MP21'; official_name_guess and description confirm it is a subset of Materials Project v2021"
+  },
+  {
+    "src_id": "ds_0067",
+    "src_title": "Mp_bgap (Eg)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "Evidence_quote explicitly states 'Mp_bgap (Eg) MP21' and description says 'Subset of MP21'"
+  },
+  {
+    "src_id": "ds_0068",
+    "src_title": "Phonons",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "Evidence_quote states 'Phonons MP21 Phonon frequency (Hz) 1265'; official_name_guess and description confirm it is a subset of MP21."
+  },
+  {
+    "src_id": "ds_0069",
+    "src_title": "Dielectric",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "INCOMING's evidence_quote states 'Subset of MP21'; ds_0064 is canonicalized as 'Materials Project v2021' with alias 'MP21'"
+  },
+  {
+    "src_id": "ds_0070",
+    "src_title": "Materials Project v2021 — Log10 Shear Modulus",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "Explicitly stated as 'Subset of MP21' and 'Elasticity_log10(G) MP21' in evidence_quote; ds_0064 is the canonical MP21 snapshot"
+  },
+  {
+    "src_id": "ds_0071",
+    "src_title": "Materials Project v2021 — Log10 Bulk Modulus",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "INCOMING evidence_quote explicitly states 'Elasticity_log10(K) MP21' and 'Subset of MP21'; ds_0064 is canonical 'Materials Project v2021' (alias 'MP21')"
+  },
+  {
+    "src_id": "ds_0072",
+    "src_title": "Fermi Energy",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0064",
+    "dst_title": "Materials Project v2021",
+    "evidence_note": "INCOMING evidence_quote explicitly states 'Fe_energy MP21' and description says 'Subset of MP21'"
+  },
+  {
+    "src_id": "ds_0074",
+    "src_title": "matbench_log_gvrh",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicitly stated as one of nine Matbench structure-property tasks; disambiguation_note confirms sub-tasks are SUBSET_OF Matbench."
+  },
+  {
+    "src_id": "ds_0075",
+    "src_title": "matbench_perovskites",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicitly named as a Matbench task in evidence_quote and description; disambiguation_note confirms matbench_perovskites is a SUBSET_OF Matbench."
+  },
+  {
+    "src_id": "ds_0076",
+    "src_title": "MP-1432-Semiconductors",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING evidence_quote: 'we selected materials from the Materials Project' + explicit filtering criteria"
+  },
+  {
+    "src_id": "ds_0077",
+    "src_title": "Materials Project v2022.11.01",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's evidence_quote explicitly states 'from the Materials Project database... as of November 1, 2022'"
+  },
+  {
+    "src_id": "ds_0082",
+    "src_title": "C10H2/C10H3+",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0021",
+    "dst_title": "Ko2020",
+    "evidence_note": "Explicitly listed as one of six subsets in Ko et al. and Maruf et al.'s benchmark; ds_0021's description confirms coverage of C10H2/C10H3+ chains."
+  },
+  {
+    "src_id": "ds_0083",
+    "src_title": "Na8/9Cl8+",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0021",
+    "dst_title": "Ko2020",
+    "evidence_note": "Explicitly listed as one of six subsets in Ko et al./Maruf et al.; ds_0021 canonical_description confirms coverage of 'Na8Cl8+/Na9Cl8 clusters'"
+  },
+  {
+    "src_id": "ds_0084",
+    "src_title": "Ag3+/−",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0021",
+    "dst_title": "Ko2020",
+    "evidence_note": "Explicitly listed as one of six subsets in evidence_quote; ds_0021 canonical_description confirms coverage of 'Ag3 trimers'"
+  },
+  {
+    "src_id": "ds_0085",
+    "src_title": "Au2-MgO",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0021",
+    "dst_title": "Ko2020",
+    "evidence_note": "Explicitly listed as one of the four core subsets in Ko2020 canonical_description and cited in evidence_quote"
+  },
+  {
+    "src_id": "ds_0086",
+    "src_title": "BTA-Cu",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0021",
+    "dst_title": "Ko2020",
+    "evidence_note": "Explicitly attributed to Ko et al. in evidence_quote as one of six subsets; Ko2020 is the established family anchor for Ko et al.'s benchmark suite."
+  },
+  {
+    "src_id": "ds_0090",
+    "src_title": "MP v.2022.10.28",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's description and evidence_quote explicitly state it is a snapshot of the Materials Project database; ds_0001 is the family anchor with disambiguation_note mandating CHILD_OF for dated snapshots."
+  },
+  {
+    "src_id": "ds_0091",
+    "src_title": "MP-crystals-2022.10.28",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0090",
+    "dst_title": "MP v.2022.10.28",
+    "evidence_note": "INCOMING explicitly states it is a 'formation-energy-only subset of the Materials Project v.2022.10.28 release'; ds_0090 is the exact dated snapshot."
+  },
+  {
+    "src_id": "ds_0092",
+    "src_title": "MP-crystals-2019.4.1",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Named 'MP-crystals-*' pattern; explicitly a formation-energy-only subset of Materials Project; base anchor ds_0001 permits CHILD_OF for such subsets per disambiguation_note."
+  },
+  {
+    "src_id": "ds_0093",
+    "src_title": "MPF2021.2.8 dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly states it is 'a down-sampled, self-consistency-filtered subset of the Materials Project v.2021.02.08 release'"
+  },
+  {
+    "src_id": "ds_0094",
+    "src_title": "Materials Project 2021.11.10",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING specifies version_or_snapshot '2021.11.10' and source_hints 'Materials Project'; ds_0001 is the canonical base Materials Project per disambiguation_note requiring snapshots to be CHILD_OF it."
+  },
+  {
+    "src_id": "ds_0096",
+    "src_title": "Open Catalyst 2022 (OC22)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "Disambiguation_note in ds_0014 explicitly lists 'OC22 (Open Catalyst 2022, oxide electrocatalysts)' as a required VERSION_OF child; family_hint and naming confirm provenance."
+  },
+  {
+    "src_id": "ds_0098",
+    "src_title": "Ab Initio Non-Crystalline Structure Database (multi-temperature subset)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0097",
+    "dst_title": "Ab Initio Non-Crystalline Structure Database (5000K)",
+    "evidence_note": "Explicitly derived by quenching and annealing last snapshots from the 5000K database"
+  },
+  {
+    "src_id": "ds_0099",
+    "src_title": "Materials Project v2018.6.1",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's official_name_guess and version_or_snapshot explicitly identify it as a dated snapshot of the Materials Project base database; ds_0001's disambiguation_note mandates this relation for MP-2018.6.1."
+  },
+  {
+    "src_id": "ds_0100",
+    "src_title": "Materials Project v2023.6.23",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's evidence_quote and description explicitly identify it as a '2023.6.23 version' and 'later Materials Project snapshot'; ds_0001 is the canonical family anchor per disambiguation_note."
+  },
+  {
+    "src_id": "ds_0107",
+    "src_title": "JARVIS-DFT 2D",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0002",
+    "dst_title": "JARVIS",
+    "evidence_note": "Disambiguation_note in ds_0002 explicitly lists 'JARVIS-2D' as a subset to be linked via SUBSET_OF; INCOMING's description and source_hints confirm it is the 2D DFT subset of JARVIS."
+  },
+  {
+    "src_id": "ds_0110",
+    "src_title": "GNoME 2000-material subset (5–6 unique species)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0010",
+    "dst_title": "GNoME",
+    "evidence_note": "INCOMING explicitly describes itself as a 'random subset of 1924 materials published by GNoME' with specific compositional criteria; ds_0010 is the canonical base GNoME dataset and its disambiguation_note mandates SUBSET_OF for such filtered splits."
+  },
+  {
+    "src_id": "ds_0113",
+    "src_title": "Custom Experimental ABX₃ Perovskite CBM/VBM Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0112",
+    "dst_title": "Custom Experimental ABX₃ Perovskite Bandgap Dataset",
+    "evidence_note": "Explicitly derived from same literature corpus as ds_0112; focuses on CBM/VBM subset of the broader bandgap dataset"
+  },
+  {
+    "src_id": "ds_0116",
+    "src_title": "Open Catalyst 2025 (OC25)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "Family anchor ds_0014's disambiguation_note explicitly names OC25 as a required VERSION_OF child"
+  },
+  {
+    "src_id": "ds_0117",
+    "src_title": "OMat24-1M",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly stated as 'development subset of OMat24' and confirmed by disambiguation_note"
+  },
+  {
+    "src_id": "ds_0118",
+    "src_title": "subsampled Alexandria (sAlex)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly stated as 'subsampled version of Alexandria' and 'new subset of Alexandria' in evidence_quote and description"
+  },
+  {
+    "src_id": "ds_0119",
+    "src_title": "WBM Test (OMat24)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly stated as 'a dedicated OMat24 test split' selecting structures from OMat24 based on WBM prototype labels."
+  },
+  {
+    "src_id": "ds_0120",
+    "src_title": "OOD-Composition Test (OMat24)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly stated as 'test split (of OMat24)' and constructed from OMat24 structures by composition filtering"
+  },
+  {
+    "src_id": "ds_0121",
+    "src_title": "OOD-Element Test (OMat24)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "INCOMING explicitly states 'OOD-Element Test split (of OMat24)' and describes it as a test split derived from OMat24; ds_0009 is the canonical OMat24 base."
+  },
+  {
+    "src_id": "ds_0122",
+    "src_title": "Matbench Discovery",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "disambiguation_note explicitly states 'MatBench Discovery are CHILD_OF (SUBSET_OF / DERIVED_FROM)'"
+  },
+  {
+    "src_id": "ds_0123",
+    "src_title": "MD17-10k",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0008",
+    "dst_title": "MD17",
+    "evidence_note": "INCOMING explicitly names 'MD17' as source and uses 'MD17-10k' naming convention; description confirms it is a trajectory-length subset of the MD17 molecular set."
+  },
+  {
+    "src_id": "ds_0126",
+    "src_title": "OQMD (v1.5)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "INCOMING explicitly states 'OQMD v1.5' and describes it as a version used for comparison; ds_0003 is the canonical base OQMD entry."
+  },
+  {
+    "src_id": "ds_0131",
+    "src_title": "revised MD17 (rMD17)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0008",
+    "dst_title": "MD17",
+    "evidence_note": "INCOMING text explicitly states 'revised version of the MD17 benchmark' and 'In this revised version of the MD17 data set...'; ds_0008's disambiguation_note confirms rMD17 is a VERSION_OF"
+  },
+  {
+    "src_id": "ds_0132",
+    "src_title": "MD17(CCSD)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0008",
+    "dst_title": "MD17",
+    "evidence_note": "Description explicitly states 'a variant of the MD17 dataset'"
+  },
+  {
+    "src_id": "ds_0134",
+    "src_title": "Integrated MP–SD2 zT Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0133",
+    "dst_title": "StarryData2 (SD2)",
+    "evidence_note": "ML model trained on SD2 experimental zT data"
+  },
+  {
+    "src_id": "ds_0134",
+    "src_title": "Integrated MP–SD2 zT Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "applied to compositions in the Materials Project database"
+  },
+  {
+    "src_id": "ds_0139",
+    "src_title": "Polymer Benchmark 2026 (PolyBench26)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0138",
+    "dst_title": "Open Polymers 2026 (OPoly26)",
+    "evidence_note": "Explicitly shares year (2026), property overlap (density, Cp, Cv, refractive index, Rg), and MD origin; description states PolyBench26 includes 'molecular dynamics simulations' and 'block/random/alternating copolymers' — matching OPoly26's scope."
+  },
+  {
+    "src_id": "ds_0139",
+    "src_title": "Polymer Benchmark 2026 (PolyBench26)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0137",
+    "dst_title": "curated Tg dataset",
+    "evidence_note": "Description states PolyBench26 uses PolyMetriX 'as the primary experimental property source for homopolymer thermal behavior' (Tg)."
+  },
+  {
+    "src_id": "ds_0139",
+    "src_title": "Polymer Benchmark 2026 (PolyBench26)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0135",
+    "dst_title": "VIPEA",
+    "evidence_note": "Description states VIPEA is 'used here to provide electronic-property benchmarks for alternating, block, and random copolymers within Poly[...]'; context confirms inclusion in PolyBench26."
+  },
+  {
+    "src_id": "ds_0141",
+    "src_title": "SuperCon3D",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0027",
+    "dst_title": "SuperCon",
+    "evidence_note": "Matches SuperCon chemical formulas and Tc values"
+  },
+  {
+    "src_id": "ds_0141",
+    "src_title": "SuperCon3D",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Matches and augments with ICSD structural entries"
+  },
+  {
+    "src_id": "ds_0149",
+    "src_title": "QM9 Charge Density (VASP)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0006",
+    "dst_title": "QM9",
+    "evidence_note": "Explicitly named as 'QM9 charge density dataset'; computes new modality (3D charge density) on QM9 molecules using VASP"
+  },
+  {
+    "src_id": "ds_0157",
+    "src_title": "Materials Project (MEGNet)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0099",
+    "dst_title": "Materials Project v2018.6.1",
+    "evidence_note": "INCOMING explicitly states it is 'a collection of 69,239 materials from the Materials Project database retrieved by Chen et al. (2019)', matching ds_0099's exact count, properties, and era; ds_0099 is the only candidate with 69,239 entries and MEGNet-adjacent usage."
+  },
+  {
+    "src_id": "ds_0158",
+    "src_title": "JARVIS-DFT 3D 2021",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0037",
+    "dst_title": "JARVIS-DFT (dft_3d)",
+    "evidence_note": "INCOMING explicitly states '55,723 3D crystalline materials from the JARVIS-DFT database... released in 2021'; ds_0037 is the canonical 'JARVIS-DFT 3D' subset, and '2021' is a time-bound release version of it."
+  },
+  {
+    "src_id": "ds_0159",
+    "src_title": "sAlex25",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "INCOMING description explicitly states 'a newly curated subsampled version of the Alexandria database'; disambiguation_note for ds_0004 mandates SUBSET_OF for such filtered versions."
+  },
+  {
+    "src_id": "ds_0163",
+    "src_title": "JARVIS-DFT 2021.5.16",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0002",
+    "dst_title": "JARVIS",
+    "evidence_note": "Disambiguation_note in ds_0002 explicitly lists 'JARVIS-DFT' as a subset of JARVIS base; INCOMING specifies version 2021.5.16 of that subset."
+  },
+  {
+    "src_id": "ds_0164",
+    "src_title": "JARVIS-DFT 2021.8.18",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0158",
+    "dst_title": "JARVIS-DFT 3D 2021",
+    "evidence_note": "INCOMING is a dated snapshot (2021.8.18) within the broader '2021' release of JARVIS-DFT 3D, matching size (55,722 vs 55,723) and property coverage; ds_0158 is the only candidate representing the 2021 version of JARVIS-DFT 3D."
+  },
+  {
+    "src_id": "ds_0165",
+    "src_title": "OQMD-EXP",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly stated as 'experimental subset derived from OQMD'; disambiguation_note confirms OQMD-EXP must be SUBSET_OF base OQMD."
+  },
+  {
+    "src_id": "ds_0166",
+    "src_title": "GNoME-381k (Merchant et al. 2023)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0010",
+    "dst_title": "GNoME",
+    "evidence_note": "INCOMING explicitly references Merchant et al. 2023 — the GNoME source paper — and reports 380,743 structures, matching the canonical '381k stable subset' of GNoME; disambiguation_note confirms such filtered splits are SUBSET_OF."
+  },
+  {
+    "src_id": "ds_0172",
+    "src_title": "PolyID Public Polymer Subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0173",
+    "dst_title": "PolyID Expanded Polymer Dataset",
+    "evidence_note": "ds_0172 is explicitly a 'filtered version of the expanded PolyID polymer dataset' containing only publicly available records — i.e., a public subset of this expanded base"
+  },
+  {
+    "src_id": "ds_0175",
+    "src_title": "LeMat-Bulk",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly stated in description: 'integrating entries from Materials Project, OQMD, and Alexandria'"
+  },
+  {
+    "src_id": "ds_0175",
+    "src_title": "LeMat-Bulk",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated in description and confirmed by evidence_quote listing 'Materials Project files' separately from 'LeMat-Bulk [PBE directory]'"
+  },
+  {
+    "src_id": "ds_0176",
+    "src_title": "Materials Project MP-20",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0044",
+    "dst_title": "Materials Project v2023.11.1",
+    "evidence_note": "INCOMING description states it is a 'benchmark subset of the Materials Project' and official_name_guess explicitly names it as '(MP-20)' within 'Materials Project v2023.11.1'; ds_0044 is the canonical row for that snapshot."
+  },
+  {
+    "src_id": "ds_0177",
+    "src_title": "Materials Project v2025.06.09",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly refers to 'MP (v2025.06.09)' as a versioned snapshot of the Materials Project; ds_0001 is the canonical base anchor per disambiguation_note."
+  },
+  {
+    "src_id": "ds_0182",
+    "src_title": "Alex-MP-ICSD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly stated as recomputed from Alexandria (including Alexandria25)"
+  },
+  {
+    "src_id": "ds_0182",
+    "src_title": "Alex-MP-ICSD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as recomputed from Materials Project (MP14)"
+  },
+  {
+    "src_id": "ds_0182",
+    "src_title": "Alex-MP-ICSD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Explicitly stated as recomputed from ICSD"
+  },
+  {
+    "src_id": "ds_0183",
+    "src_title": "Alex-MP-ICSD magnetic density subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0182",
+    "dst_title": "Alex-MP-ICSD",
+    "evidence_note": "INCOMING description explicitly states 'Subset of ~605,000 structures from Alex-MP-ICSD'"
+  },
+  {
+    "src_id": "ds_0184",
+    "src_title": "Alex-MP-ICSD bandgap subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0182",
+    "dst_title": "Alex-MP-ICSD",
+    "evidence_note": "INCOMING text explicitly states 'Subset of 42,000 structures from Alex-MP-ICSD'"
+  },
+  {
+    "src_id": "ds_0185",
+    "src_title": "Alex-MP-ICSD bulk modulus subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0182",
+    "dst_title": "Alex-MP-ICSD",
+    "evidence_note": "INCOMING states 'subset of 5,000 structures from Alex-MP-ICSD' and source_hints include 'Alex-MP-ICSD'"
+  },
+  {
+    "src_id": "ds_0186",
+    "src_title": "ICSD release 2023.1",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING explicitly states 'ICSD release 2023.1'; ds_0011 is the canonical base ICSD anchor"
+  },
+  {
+    "src_id": "ds_0187",
+    "src_title": "Alex-MP-20",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "explicitly stated in evidence_quote: 'recomputed from ... Alexandria'"
+  },
+  {
+    "src_id": "ds_0187",
+    "src_title": "Alex-MP-20",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "explicitly stated in evidence_quote: 'recomputed from the Materials Project (MP)'"
+  },
+  {
+    "src_id": "ds_0188",
+    "src_title": "Alex-MP-ICSD (disordered extension)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0182",
+    "dst_title": "Alex-MP-ICSD",
+    "evidence_note": "INCOMING explicitly states it is an 'extended version of Alex-MP-ICSD' adding 117,652 disordered ICSD structures to the original 850,384 ordered ones."
+  },
+  {
+    "src_id": "ds_0199",
+    "src_title": "Gong et al. phonon dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'derived from phonon density of states for Materials Project entries'; computes thermodynamic integrals (U, Cv) on MP structures."
+  },
+  {
+    "src_id": "ds_0209",
+    "src_title": "TEID-dataset PF_n_700 / PF_P_700",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0208",
+    "dst_title": "MatHub-3d",
+    "evidence_note": "INCOMING description explicitly states 'curated subsets extracted from MatHub-3d'"
+  },
+  {
+    "src_id": "ds_0211",
+    "src_title": "MP-20-Charge",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly constructed by querying the Materials Project database per evidence_quote; includes MP-20 size filter plus additional thermodynamic, geometric, and data-availability constraints."
+  },
+  {
+    "src_id": "ds_0213",
+    "src_title": "C2DB 2024",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0015",
+    "dst_title": "Computational 2D Materials Database (C2DB)",
+    "evidence_note": "INCOMING explicitly names 'C2DB (2024 version)' and describes it as a temporally bounded release (4535 entries 'at the time of this study'), matching ds_0015 as the base C2DB."
+  },
+  {
+    "src_id": "ds_0223",
+    "src_title": "3-fold-only Cads Database",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0222",
+    "dst_title": "Cads Database",
+    "evidence_note": "INCOMING description explicitly states 'A filtered subset of the Cads Database'"
+  },
+  {
+    "src_id": "ds_0224",
+    "src_title": "Simple Dataset33",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "family_hint='Open Catalyst Project (OC)' + source_hints=['Open Catalyst Project'] + disambiguation_note mandates derived datasets be CHILD_OF anchor"
+  },
+  {
+    "src_id": "ds_0225",
+    "src_title": "Complex Dataset33",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "Explicit family_hint='Open Catalyst Project (OC)' and source_hints=['Open Catalyst Project']; disambiguation_note of ds_0014 requires external ref.-based splits like this to be SUBSET_OF the family anchor"
+  },
+  {
+    "src_id": "ds_0226",
+    "src_title": "Organic Dataset34",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "family_hint and source_hints explicitly state 'Open Catalyst Project (OC)'"
+  },
+  {
+    "src_id": "ds_0231",
+    "src_title": "MP-20 thermal conductivity screening set",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0176",
+    "dst_title": "Materials Project MP-20",
+    "evidence_note": "Explicitly stated as 'subset of MP-20' in description and source_hints"
+  },
+  {
+    "src_id": "ds_0232",
+    "src_title": "MP-20-valence",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0176",
+    "dst_title": "Materials Project MP-20",
+    "evidence_note": "INCOMING description states 'derived, valence-annotated version of MP-20'; source_hints = ['MP-20']"
+  },
+  {
+    "src_id": "ds_0235",
+    "src_title": "HEM-enriched PN dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly sourced from Materials Project per source_hints and evidence_quote"
+  },
+  {
+    "src_id": "ds_0235",
+    "src_title": "HEM-enriched PN dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly sourced from OQMD per source_hints and evidence_quote"
+  },
+  {
+    "src_id": "ds_0235",
+    "src_title": "HEM-enriched PN dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Explicitly sourced from ICSD per source_hints and evidence_quote"
+  },
+  {
+    "src_id": "ds_0239",
+    "src_title": "AHTech LCE Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0238",
+    "dst_title": "AHTech Additive Library",
+    "evidence_note": "INCOMING evidence_quote states 'A library of 180 small-molecule additives [...] was evaluated [...] for zinc metal deposition Coulombic efficiencies (CEs)' — directly naming ds_0238 as the source library"
+  },
+  {
+    "src_id": "ds_0252",
+    "src_title": "PAH101",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "Explicitly states 'All structures originate from experimental crystallographic data in the CSD'"
+  },
+  {
+    "src_id": "ds_0264",
+    "src_title": "MAD-benchmark dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0263",
+    "dst_title": "Massive Atomistic Diversity (MAD)",
+    "evidence_note": "explicitly named as source in description and evidence_quote"
+  },
+  {
+    "src_id": "ds_0264",
+    "src_title": "MAD-benchmark dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0033",
+    "dst_title": "MP trajectory (MPtrj)",
+    "evidence_note": "explicitly named in source_hints and description as 'MPtrj'"
+  },
+  {
+    "src_id": "ds_0264",
+    "src_title": "MAD-benchmark dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0128",
+    "dst_title": "MD22",
+    "evidence_note": "explicitly named in source_hints and description as 'MD22'"
+  },
+  {
+    "src_id": "ds_0264",
+    "src_title": "MAD-benchmark dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0031",
+    "dst_title": "SPICE",
+    "evidence_note": "explicitly named in source_hints and description as 'SPICE'"
+  },
+  {
+    "src_id": "ds_0266",
+    "src_title": "SHIFTML-molcrys",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "Explicitly stated as 'curated subset of molecular crystals from the Cambridge Structural Database'"
+  },
+  {
+    "src_id": "ds_0268",
+    "src_title": "Cambridge Structural Database (CSD) 6.00",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "INCOMING explicitly names 'Cambridge Structural Database (CSD)' and gives version '6.00'; ds_0217 is the canonical base CSD entry with matching title, family, and no conflicting disambiguation."
+  },
+  {
+    "src_id": "ds_0269",
+    "src_title": "OE62 dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0268",
+    "dst_title": "Cambridge Structural Database (CSD) 6.00",
+    "evidence_note": "CSD 6.00 description explicitly states 'used to derive OE62'; OE62 is extracted, DFT-optimized, and filtered from CSD"
+  },
+  {
+    "src_id": "ds_0283",
+    "src_title": "MamunHighT2019 (Catalysis-Hub)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "INCOMING's description explicitly calls it 'a large-scale, computationally consistent subset of the Catalysis-Hub database'; ds_0282 is the only Catalysis-Hub base dataset in candidates."
+  },
+  {
+    "src_id": "ds_0285",
+    "src_title": "OQMD-ICSD",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly disseminated by OQMD; disambiguation_note mandates SUBSET_OF for OQMD-ICSD"
+  },
+  {
+    "src_id": "ds_0300",
+    "src_title": "Harvard Organic Photovoltaic Dataset (HOPV15)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0106",
+    "dst_title": "Harvard Organic Photovoltaic Dataset (HOPV)",
+    "evidence_note": "HOPV15 is the 2015 version of the Harvard Organic Photovoltaic Dataset family; ds_0106 is the unversioned base entry with matching canonical_title root and family"
+  },
+  {
+    "src_id": "ds_0304",
+    "src_title": "NCBI Resilin Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0302",
+    "dst_title": "NCBI Protein Database",
+    "evidence_note": "Explicitly sourced from NCBI Protein Database using keyword 'resilin'; 2,537-protein subset"
+  },
+  {
+    "src_id": "ds_0305",
+    "src_title": "Optimized Hydrogel Dataset (341)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0303",
+    "dst_title": "DM-Driven Hydrogel Dataset",
+    "evidence_note": "Explicitly built by augmenting the 180-hydrogel dataset with 161 new ML-optimized and experimentally validated formulations"
+  },
+  {
+    "src_id": "ds_0318",
+    "src_title": "ZeoDiff-HighThroughput Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0316",
+    "dst_title": "IZA Zeolite Structure Database",
+    "evidence_note": "Explicitly sourced from IZA Zeolite Structure Database per evidence_quote and description"
+  },
+  {
+    "src_id": "ds_0318",
+    "src_title": "ZeoDiff-HighThroughput Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0317",
+    "dst_title": "Predicted Crystallography Open Database (PCOD)",
+    "evidence_note": "Explicitly sourced from Predicted Crystallography Open Database (PCOD) per evidence_quote and description"
+  },
+  {
+    "src_id": "ds_0218",
+    "src_title": "CoRE MOF 2019 database",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0323",
+    "dst_title": "CoRE-MOFs database",
+    "evidence_note": "CoRE MOF 2019 is an explicit version of the CoREMOF family"
+  },
+  {
+    "src_id": "ds_0319",
+    "src_title": "CoRE MOF 2024",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0323",
+    "dst_title": "CoRE-MOFs database",
+    "evidence_note": "CoRE MOF 2024 is an explicit version of the CoREMOF family"
+  },
+  {
+    "src_id": "ds_0328",
+    "src_title": "PolyPack",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0326",
+    "dst_title": "PolyData",
+    "evidence_note": "INCOMING description states 'A subset of PolyData'; ds_0326 description explicitly lists 'PolyPack (packed periodic polymer chains)' as one of its three subsets."
+  },
+  {
+    "src_id": "ds_0329",
+    "src_title": "PolyDiss",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0326",
+    "dst_title": "PolyData",
+    "evidence_note": "INCOMING description states 'A subset of PolyData'; ds_0326's canonical_description explicitly lists PolyDiss as one of its three subsets."
+  },
+  {
+    "src_id": "ds_0330",
+    "src_title": "PolyCrop",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0326",
+    "dst_title": "PolyData",
+    "evidence_note": "Explicitly stated in INCOMING description and ds_0326 canonical_description as one of PolyData's three core subsets."
+  },
+  {
+    "src_id": "ds_0331",
+    "src_title": "ICSD subset (70,120 structures, ≤40 atoms, ≤7 elements)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING states 'we meticulously selected 70,120 crystal structures from the ICSD' and matches ds_0011's canonical title, family, and disambiguation_note confirming subset status."
+  },
+  {
+    "src_id": "ds_0333",
+    "src_title": "MP-105K",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly states '105,321 theoretical structures from the MP database' and description confirms it is a subset drawn from Materials Project; ds_0001 is the canonical base anchor."
+  },
+  {
+    "src_id": "ds_0334",
+    "src_title": "MP-Experimental-20237",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING text states '20,237 experimentally synthesized structures in the MP database' and 'outside the training data', explicitly identifying it as a subset of the base Materials Project."
+  },
+  {
+    "src_id": "ds_0343",
+    "src_title": "Ji-Zhang Glass-Forming Region (GFR) Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0203",
+    "dst_title": "SciGlass",
+    "evidence_note": "Source_hints explicitly lists 'SciGlass'; description states compositions extracted from glass-forming region maps and literature, with SciGlass serving as a primary experimental reference database"
+  },
+  {
+    "src_id": "ds_0351",
+    "src_title": "aflowsmall",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0007",
+    "dst_title": "AFLOW",
+    "evidence_note": "INCOMING description explicitly states 'curated subset of AFLOWLib'; ds_0007 is the canonical AFLOW base with disambiguation_note confirming subset linkage"
+  },
+  {
+    "src_id": "ds_0352",
+    "src_title": "aflow",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0351",
+    "dst_title": "aflowsmall",
+    "evidence_note": "INCOMING explicitly states it is 'an extended version of the aflowsmall subset'"
+  },
+  {
+    "src_id": "ds_0353",
+    "src_title": "Open Catalyst 2020 (OC20)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0014",
+    "dst_title": "Open Catalyst Project (OC)",
+    "evidence_note": "Explicitly named in ds_0014's disambiguation_note as a concrete release of the Open Catalyst Project (OC) family."
+  },
+  {
+    "src_id": "ds_0354",
+    "src_title": "OC20200K",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING description states '200K-subsampled split of the OC20 dataset'; source_hints include 'OC20'; evidence_quote references 'OC20200K subset' and 'official training split' of OC20."
+  },
+  {
+    "src_id": "ds_0355",
+    "src_title": "OC20 O* subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "Explicitly named as 'OC20 O* subset'; description states 'subset of OC20'; family_hint and source_hints confirm provenance from OC20."
+  },
+  {
+    "src_id": "ds_0356",
+    "src_title": "OMat24 rattled-1000",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly named as 'rattled-1000-subsampled subset of the benchmark' where benchmark = OMat24; disambiguation_note for ds_0009 confirms Rattled splits are SUBSET_OF OMat24."
+  },
+  {
+    "src_id": "ds_0357",
+    "src_title": "Catalysis-Hub Alonso et al. dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "INCOMING description and evidence_quote explicitly state it is a benchmark dataset 'from Catalysis-Hub' focused on binary intermetallics; ds_0282 is the canonical base Catalysis-Hub Surface Reactions Database"
+  },
+  {
+    "src_id": "ds_0358",
+    "src_title": "Catalysis-Hub Saini et al. dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "Explicitly stated as 'benchmark dataset from Catalysis-Hub'; not the full database but a curated subset for transition metal alloys"
+  },
+  {
+    "src_id": "ds_0359",
+    "src_title": "Catalysis-Hub Li et al. dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "INCOMING's evidence_quote and description explicitly call it a 'benchmark dataset from Catalysis-Hub', and ds_0282 is the canonical base Catalysis-Hub Surface Reactions Database"
+  },
+  {
+    "src_id": "ds_0364",
+    "src_title": "TCNI12 + DICTRA mobility dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0363",
+    "dst_title": "TCNI12 CALPHAD dataset",
+    "evidence_note": "Explicitly built using TCNI12 thermodynamic database + added mobility parameters and DICTRA simulations"
+  },
+  {
+    "src_id": "ds_0365",
+    "src_title": "Materials Project Li-containing compounds (n=21,576)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly extracted from Materials Project per description and evidence_quote"
+  },
+  {
+    "src_id": "ds_0377",
+    "src_title": "DAAA External Validation Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0374",
+    "dst_title": "DAAA Benchmark Dataset",
+    "evidence_note": "Explicitly described as 'another dataset with the same information' built from later DAAA studies to evaluate models against the benchmark set; shares catalyst/solvent context and belongs to same DAAA family."
+  },
+  {
+    "src_id": "ds_0379",
+    "src_title": "SiCNH-periodic-4000K",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0378",
+    "dst_title": "SiCNH-periodic",
+    "evidence_note": "Same Si−C−N−H DFT database; ds_0378 covers 300–1800 K, INCOMING extends to 4000 K as a dedicated high-energy subset for MLIP transferability"
+  },
+  {
+    "src_id": "ds_0378",
+    "src_title": "SiCNH-periodic",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "SiCNH-periodic is described as a subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0383",
+    "src_title": "Amorphous-Silicon",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "Amorphous-Silicon is described as a subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0384",
+    "src_title": "SiCNH-crystal-structure-prediction",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "SiCNH-crystal-structure-prediction is described as a subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0380",
+    "src_title": "SiCNH-surface",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "SiCNH-surface is described as a subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0379",
+    "src_title": "SiCNH-periodic-4000K",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "SiCNH-periodic-4000K is described as a high-energy subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0382",
+    "src_title": "Amorphous-Carbon-250",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0385",
+    "dst_title": "SiCNH DFT Training Database",
+    "evidence_note": "Amorphous-Carbon-250 is described as a denser amorphous carbon subset of the Si−C−N−H DFT database"
+  },
+  {
+    "src_id": "ds_0390",
+    "src_title": "matbench_expt_gap",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicitly stated as 'from Matbench'; disambiguation_note confirms matbench_expt_gap is a SUBSET_OF Matbench"
+  },
+  {
+    "src_id": "ds_0393",
+    "src_title": "Materials Project ABX3 Perovskites (n=2703)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING evidence_quote states 'Our database is mainly based on the Materials Project database' and describes filtering to ABX3 perovskites (2703 after preprocessing); ds_0001 is the canonical base MP row."
+  },
+  {
+    "src_id": "ds_0396",
+    "src_title": "DICE (Diverse Inventory of CoRE COFs for Electrodes)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0395",
+    "dst_title": "CoRE COF database",
+    "evidence_note": "Explicitly stated in description and evidence_quote: 'drawn from the CoRE COF database' and 'curated subset of 140 COFs'"
+  },
+  {
+    "src_id": "ds_0397",
+    "src_title": "DICE-V (DICE dataset labeled with OCV)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0396",
+    "dst_title": "DICE (Diverse Inventory of CoRE COFs for Electrodes)",
+    "evidence_note": "Explicitly stated: 'a labeled sub-dataset derived from DICE'; evidence_quote names DICE-V as one of two DICE-derived datasets."
+  },
+  {
+    "src_id": "ds_0398",
+    "src_title": "DICE-C (DICE dataset labeled with capacity)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0396",
+    "dst_title": "DICE (Diverse Inventory of CoRE COFs for Electrodes)",
+    "evidence_note": "INCOMING evidence_quote states 'DICE-C' is one of two datasets derived from DICE; description confirms 'derived from DICE'"
+  },
+  {
+    "src_id": "ds_0399",
+    "src_title": "Materials Project v2022",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING states '2022 version of the Materials Project database'; ds_0001 is the canonical base anchor per disambiguation_note requiring all dated snapshots to be CHILD_OF it."
+  },
+  {
+    "src_id": "ds_0400",
+    "src_title": "Materials Project API (v2024)",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's 'family_hint', 'source_hints', and description explicitly identify it as a versioned snapshot of the Materials Project base database."
+  },
+  {
+    "src_id": "ds_0403",
+    "src_title": "Iminium-Based Secondary Amine Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0402",
+    "dst_title": "Secondary Amine Organocatalysis Database",
+    "evidence_note": "INCOMING's description explicitly states it is 'a mechanistically filtered subset of 195 reactions from the broader secondary amine database', and ds_0402 is the only candidate matching that family and scale (452 reactions, includes enals/enones)."
+  },
+  {
+    "src_id": "ds_0404",
+    "src_title": "tmQM",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "Explicitly stated: 'derived from the Cambridge Structural Database (CSD)'"
+  },
+  {
+    "src_id": "ds_0405",
+    "src_title": "2D-Perovskite Database",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0026",
+    "dst_title": "Perovskite Database",
+    "evidence_note": "Description states it expands the catalog 'beyond the main Perovskite Database'; evidence_quote confirms shared scope including non-device reports."
+  },
+  {
+    "src_id": "ds_0407",
+    "src_title": "Hybrid Perovskite Ions Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0024",
+    "dst_title": "NOMAD",
+    "evidence_note": "Explicitly hosted 'in NOMAD'; NOMAD provides infrastructure, normalization, and API access — foundational computational context"
+  },
+  {
+    "src_id": "ds_0407",
+    "src_title": "Hybrid Perovskite Ions Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0026",
+    "dst_title": "Perovskite Database",
+    "evidence_note": "'Perovskite Database' listed in source_hints; primary experimental source of perovskite composition knowledge"
+  },
+  {
+    "src_id": "ds_0407",
+    "src_title": "Hybrid Perovskite Ions Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0405",
+    "dst_title": "2D-Perovskite Database",
+    "evidence_note": "'2D-perovskite database' listed in source_hints; explicitly contributed 177 unique A-site ions to the 293+ inventory"
+  },
+  {
+    "src_id": "ds_0407",
+    "src_title": "Hybrid Perovskite Ions Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0160",
+    "dst_title": "PubChem",
+    "evidence_note": "'PubChem' listed in source_hints; used for chemical identifiers (CAS, SMILES) and molecular data"
+  },
+  {
+    "src_id": "ds_0413",
+    "src_title": "Cambridge Structural Database (CSD) v5.45",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "v5.45 is a dated snapshot of the base CSD"
+  },
+  {
+    "src_id": "ds_0413",
+    "src_title": "Cambridge Structural Database (CSD) v5.45",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "filtered to three-dimensional MOF structures"
+  },
+  {
+    "src_id": "ds_0415",
+    "src_title": "ElectrolyteGPT-1M",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0160",
+    "dst_title": "PubChem",
+    "evidence_note": "Explicitly sourced from PubChem per source_hints and description"
+  },
+  {
+    "src_id": "ds_0415",
+    "src_title": "ElectrolyteGPT-1M",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly augmented with compounds from Materials Project per description"
+  },
+  {
+    "src_id": "ds_0415",
+    "src_title": "ElectrolyteGPT-1M",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0309",
+    "dst_title": "eMolecules 2020-12-19",
+    "evidence_note": "Explicitly sourced from eMolecules per source_hints and description"
+  },
+  {
+    "src_id": "ds_0415",
+    "src_title": "ElectrolyteGPT-1M",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0414",
+    "dst_title": "Electrolyte Database (EDB)",
+    "evidence_note": "Explicitly added all compounds from EDB per evidence_quote and description"
+  },
+  {
+    "src_id": "ds_0417",
+    "src_title": "Materials Project (oxidative stability)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly sources 'oxidative stability (adiabatic ionization energy) labels for ~18,000 organic molecules' from the Materials Project; ds_0001 is the canonical base Materials Project database, and its disambiguation_note mandates subset treatment."
+  },
+  {
+    "src_id": "ds_0418",
+    "src_title": "EDB-1",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0414",
+    "dst_title": "Electrolyte Database (EDB)",
+    "evidence_note": "EDB-1 is explicitly a small, manually curated subset (104 entries) of the larger Electrolyte Database (EDB) (~18,316 entries), sharing identical curation methodology (250+ papers) and domain (liquid electrolytes, ionic conductivity)."
+  },
+  {
+    "src_id": "ds_0419",
+    "src_title": "EDB-2",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0414",
+    "dst_title": "Electrolyte Database (EDB)",
+    "evidence_note": "EDB-2 is a Coulombic efficiency subset of the broader Electrolyte Database (EDB), which explicitly includes CE among its properties per canonical_description."
+  },
+  {
+    "src_id": "ds_0420",
+    "src_title": "OC20-2M",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING description states 'subsampling of the full OC20 dataset'; ds_0353 is the canonical OC20 version row"
+  },
+  {
+    "src_id": "ds_0421",
+    "src_title": "OC20-20M",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING description states 'subsampling of OC20'; ds_0353 is canonical OC20"
+  },
+  {
+    "src_id": "ds_0423",
+    "src_title": "OC20 NEB (OC20NEB)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "Explicitly stated: 'a subset of OC20 containing transition state structures obtained via nudged elastic band (NEB) calculations'"
+  },
+  {
+    "src_id": "ds_0424",
+    "src_title": "Materials Project MPTS-52",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'derived from the Materials Project' and defined by atom-count filter; matches base db ds_0001 per disambiguation_note requiring subsets to be CHILD_OF."
+  },
+  {
+    "src_id": "ds_0425",
+    "src_title": "CrysDB",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated in description: 'compiled from Materials Project and OQMD'"
+  },
+  {
+    "src_id": "ds_0425",
+    "src_title": "CrysDB",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly stated in description: 'compiled from Materials Project and OQMD'"
+  },
+  {
+    "src_id": "ds_0433",
+    "src_title": "AIRES Crystal Image Recognition Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0431",
+    "dst_title": "AIRES Initial ZIF Synthesis Dataset",
+    "evidence_note": "INCOMING explicitly states images were 'collected from reactions of eight starting linkers', matching ds_0431's 'eight known imidazole/benzimidazole-based linkers' and high-throughput ZIF synthesis setup; INCOMING is an optical image classification dataset derived from that reaction system."
+  },
+  {
+    "src_id": "ds_0434",
+    "src_title": "MP60-CALYPSO dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly states 'ambient-pressure crystal structures obtained from the MP database'"
+  },
+  {
+    "src_id": "ds_0436",
+    "src_title": "Materials Project v2023.02.07",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING's raw_title, official_name_guess, family_hint, source_hints, and evidence_quote all explicitly identify it as a dated snapshot of the Materials Project base database."
+  },
+  {
+    "src_id": "ds_0442",
+    "src_title": "PubChem-based hypothetical polyimides",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0160",
+    "dst_title": "PubChem",
+    "evidence_note": "Explicitly states 'hypothetical polyimides generated using small molecules from PubChem' and 'generated based on ... PubChem' in evidence_quote and description."
+  },
+  {
+    "src_id": "ds_0444",
+    "src_title": "Materials Project composition-level subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'curated subset of ... entries from the Materials Project' with composition-based deduplication"
+  },
+  {
+    "src_id": "ds_0445",
+    "src_title": "Materials Project oxide/fluoride/oxyfluoride/phosphate/sulphate subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated: 'drawn from the Materials Project' and defined by anion-family filtering"
+  },
+  {
+    "src_id": "ds_0451",
+    "src_title": "Materials Project Battery Library",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING description states 'from Materials Project (MP)' and defines a domain-specific subset (battery-related materials with ion-specific properties); ds_0001's disambiguation_note mandates subset treatment"
+  },
+  {
+    "src_id": "ds_0455",
+    "src_title": "Ni-Au experimental dataset (Ref. 20)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0454",
+    "dst_title": "Springer Materials (SpMat)",
+    "evidence_note": "Explicitly stated in description and evidence_quote: 'digitized and merged with Landolt-Börnstein data'; 'manually extracted from the Landolt–Börnstein database [13] and a recent study on Ni-Au [20]'"
+  },
+  {
+    "src_id": "ds_0459",
+    "src_title": "Tobacco-MOF 1.0",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0324",
+    "dst_title": "ToBaCCo MOF Database",
+    "evidence_note": "INCOMING explicitly names 'Tobacco-MOF' as family and '1.0' as version; ds_0324 is the only candidate with family='Tobacco' and matching domain (topology-guided hypothetical MOFs); no disambiguation_note forbids this link."
+  },
+  {
+    "src_id": "ds_0460",
+    "src_title": "Mercado COF Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0447",
+    "dst_title": "Smit’s hypoCOF database",
+    "evidence_note": "INCOMING explicitly states it is 'from the unlabelled dataset of Mercado et al.47', and ds_0447 is described as 'a prior database... introduced by Mercado et al.'"
+  },
+  {
+    "src_id": "ds_0460",
+    "src_title": "Mercado COF Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0461",
+    "dst_title": "Mercado COF Dataset (unlabelled)",
+    "evidence_note": "INCOMING is the unlabelled superset; ds_0460 is the labelled 2471-COF subset subsampled from it, per evidence_quote"
+  },
+  {
+    "src_id": "ds_0463",
+    "src_title": "OH-BMA",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0283",
+    "dst_title": "MamunHighT2019 (Catalysis-Hub)",
+    "evidence_note": "Evidence_quote states 'adapted from Mamun et al.,61'; ds_0283 is the canonical registry entry for Mamun et al. 2019 bimetallic alloy dataset"
+  },
+  {
+    "src_id": "ds_0467",
+    "src_title": "OMol25 Li-ion battery electrolyte subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0270",
+    "dst_title": "Open Molecules 2025 (OMol25)",
+    "evidence_note": "INCOMING text explicitly states 'filtered subset of OMol25' and describes multi-step filtering applied to OMol25's electrolyte structures"
+  },
+  {
+    "src_id": "ds_0468",
+    "src_title": "OC20-S2EF 2M",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING is the S2EF task split (2M frames) of OC20; explicitly named 'Open Catalyst 2020 Structure to Energy and Forces dataset (OC20-S2EF 2M)' and family_hint/source_hints confirm OC20 provenance"
+  },
+  {
+    "src_id": "ds_0469",
+    "src_title": "Alloy-GMAE",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "Evidence_quote states 'Alloy-GMAE ... is derived from the Catalysis Hub'; ds_0282 is the canonical base Catalysis-Hub database"
+  },
+  {
+    "src_id": "ds_0472",
+    "src_title": "OC20-LMAE",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "Explicitly stated in evidence_quote: 'OC20-LMAE dataset was filtered from the OC20'"
+  },
+  {
+    "src_id": "ds_0473",
+    "src_title": "WBM high-energy states dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0012",
+    "dst_title": "Wang-Botti-Marques (WBM) Dataset",
+    "evidence_note": "Explicitly constructed from 'randomly selected WBM structures' per evidence_quote and description"
+  },
+  {
+    "src_id": "ds_0476",
+    "src_title": "SuperCon (NIMS RDF v1.2)",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0027",
+    "dst_title": "SuperCon",
+    "evidence_note": "INCOMING explicitly states 'cleaned SuperCon dataset derived from the NIMS Materials Data Repository (MDR) SuperCon RDF (version 1.2)' and names 'SuperCon (NIMS RDF v1.2)' — directly evidencing it as a snapshot of the base SuperCon database."
+  },
+  {
+    "src_id": "ds_0477",
+    "src_title": "Konno et al. COD Candidate Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0013",
+    "dst_title": "Crystallography Open Database (COD)",
+    "evidence_note": "Explicitly generated by applying ML model to 48,000 COD entries"
+  },
+  {
+    "src_id": "ds_0478",
+    "src_title": "Recent Superconductor Validation Set (2017–2024)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0476",
+    "dst_title": "SuperCon (NIMS RDF v1.2)",
+    "evidence_note": "Explicitly defined as absent from and constructed in relation to SuperCon v1.2 for evaluation; provenance stated in evidence_quote"
+  },
+  {
+    "src_id": "ds_0139",
+    "src_title": "Polymer Benchmark 2026 (PolyBench26)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0480",
+    "dst_title": "PolyBench",
+    "evidence_note": "PolyBench26 is explicitly named as 'Polymer Benchmark 2026 (PolyBench26)' and shares family_hint 'PolyBench'; per naming convention and temporal logic (2026), it is a version of the base PolyBench family."
+  },
+  {
+    "src_id": "ds_0482",
+    "src_title": "TFC Film Formation D2 Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0481",
+    "dst_title": "TFC Film Formation D1 Dataset",
+    "evidence_note": "D2 = the 1246 in-house reactions portion of D1 (which adds 477 literature entries); confirmed by identical reaction count and explicit 'our data' phrasing in evidence_quote"
+  },
+  {
+    "src_id": "ds_0483",
+    "src_title": "TFC Film Formation D3 Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0482",
+    "dst_title": "TFC Film Formation D2 Dataset",
+    "evidence_note": "INCOMING evidence_quote: 'D3 contained all of the D2 dataset as well as the DFT calculation results.'"
+  },
+  {
+    "src_id": "ds_0487",
+    "src_title": "CoRE MOF 2019 v1.1.3",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0218",
+    "dst_title": "CoRE MOF 2019 database",
+    "evidence_note": "INCOMING is a patch-versioned snapshot (v1.1.3) of the 'CoRE MOF 2019' release represented by ds_0218"
+  },
+  {
+    "src_id": "ds_0488",
+    "src_title": "Alex-1",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly stated: 'curated subset... extracted from Alexandria'"
+  },
+  {
+    "src_id": "ds_0489",
+    "src_title": "Alex-2",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0488",
+    "dst_title": "Alex-1",
+    "evidence_note": "Explicitly stated: 'we augmented Alex-1 with 313,670 unstable materials, resulting in ... Alex-2'"
+  },
+  {
+    "src_id": "ds_0492",
+    "src_title": "MOSAEC-DB",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "INCOMING description states it was 'sampled from the Cambridge Structural Database (CSD)' and evidence_quote confirms sourcing from CSD to avoid CoRE MOF limitations."
+  },
+  {
+    "src_id": "ds_0495",
+    "src_title": "StarryData2 Skutterudite zT Subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0133",
+    "dst_title": "StarryData2 (SD2)",
+    "evidence_note": "INCOMING explicitly cites 'Starry Data repository' as source and describes skutterudite subset of experimental thermoelectric data; ds_0133 is StarryData2 (SD2), defined as experimental thermoelectric database extracting from 7,000+ papers — direct provenance"
+  },
+  {
+    "src_id": "ds_0497",
+    "src_title": "Alexandria v2023.12.29",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "INCOMING's raw_title and evidence_quote explicitly identify it as a versioned snapshot ('v2023.12.29') of the Alexandria database; ds_0004 is the canonical base Alexandria entry."
+  },
+  {
+    "src_id": "ds_0499",
+    "src_title": "SHG-25 scissor-corrected subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0496",
+    "dst_title": "SHG-25",
+    "evidence_note": "INCOMING text explicitly states 'scissor-corrected subset of SHG-25' and evidence_quote confirms derivation from SHG-25"
+  },
+  {
+    "src_id": "ds_0500",
+    "src_title": "Phonix Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0025",
+    "dst_title": "PBE MDR Phonon Dataset",
+    "evidence_note": "Explicitly built from Phonondb (v2018-04-07), which is ds_0025"
+  },
+  {
+    "src_id": "ds_0500",
+    "src_title": "Phonix Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly built from Materials Project (v2022.10.28), which is ds_0001"
+  },
+  {
+    "src_id": "ds_0504",
+    "src_title": "Materials Project and OQMD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly cites 'Materials Project' as a source"
+  },
+  {
+    "src_id": "ds_0504",
+    "src_title": "Materials Project and OQMD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "INCOMING explicitly cites 'OQMD' as a source"
+  },
+  {
+    "src_id": "ds_0505",
+    "src_title": "QMOF-HSE Subset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0219",
+    "dst_title": "Quantum MOF Database (QMOF)",
+    "evidence_note": "INCOMING description states 'curated subset of 2169 MOFs extracted from the full QMOF database'; source_hints include 'QMOF database'"
+  },
+  {
+    "src_id": "ds_0368",
+    "src_title": "Hennig-Cerqueira Electron-Phonon Superconductor Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0506",
+    "dst_title": "DS-A (Dynamically Stable Superconductors)",
+    "evidence_note": "ds_0368 explicitly cites 'Cerqueira et al. [38]' as one of its two foundational electron-phonon superconductor sources; INCOMING is that source"
+  },
+  {
+    "src_id": "ds_0509",
+    "src_title": "Matbench Steels (matbench_steels)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicitly stated as 'part of the Matbench benchmark suite' and 'a dataset from Matbench' in description and evidence_quote."
+  },
+  {
+    "src_id": "ds_0510",
+    "src_title": "Matra-Genoa-MPAS",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as merged from Materials Project (v2023.02.07)"
+  },
+  {
+    "src_id": "ds_0510",
+    "src_title": "Matra-Genoa-MPAS",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly stated as merged from Alexandria"
+  },
+  {
+    "src_id": "ds_0511",
+    "src_title": "ORB",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly comprises 'Alexandria structures, chemically substituted variants, and PyXtal-generated random structures', all re-optimized with ORBITAL uMLIP; 'source_hints' and 'family_hint' both point to Alexandria."
+  },
+  {
+    "src_id": "ds_0512",
+    "src_title": "MP (Bartel decomposition enthalpy)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING text states 'structures from MP with computationally-predicted decomposition enthalpy, previously identified by Bartel et al.' — explicit derivation from base MP."
+  },
+  {
+    "src_id": "ds_0513",
+    "src_title": "OC20 IS2RES",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING explicitly identifies as 'OC20 IS2RES', where OC20 is ds_0353; IS2RES is a standard task split (initial→relaxed) within OC20"
+  },
+  {
+    "src_id": "ds_0514",
+    "src_title": "OC20-Dense",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING description states 'extended trajectory-based subset of OC20'; family_hint and source_hints confirm provenance from OC20"
+  },
+  {
+    "src_id": "ds_0516",
+    "src_title": "Mat-SFT",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly named in source_hints and evidence_quote (MP-ids)"
+  },
+  {
+    "src_id": "ds_0516",
+    "src_title": "Mat-SFT",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly named in source_hints"
+  },
+  {
+    "src_id": "ds_0516",
+    "src_title": "Mat-SFT",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Explicitly named in source_hints and evidence_quote (ICSD-ids)"
+  },
+  {
+    "src_id": "ds_0517",
+    "src_title": "Mat-252K-SFT",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0516",
+    "dst_title": "Mat-SFT",
+    "evidence_note": "INCOMING evidence_quote states 'constructed [...] from the Mat-SFT corpus'; disambiguation_note of ds_0516 does not forbid derivation"
+  },
+  {
+    "src_id": "ds_0518",
+    "src_title": "Mat-20K-RL",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0517",
+    "dst_title": "Mat-252K-SFT",
+    "evidence_note": "Explicitly stated in source_hints and description: 'derived from Mat-252K-SFT'"
+  },
+  {
+    "src_id": "ds_0521",
+    "src_title": "OC2020 (S2EF)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0353",
+    "dst_title": "Open Catalyst 2020 (OC20)",
+    "evidence_note": "INCOMING specifies 'OC2020 (S2EF)' with family_hint='Open Catalyst Project (OC)' and subset_or_split='S2EF'; ds_0353 is 'Open Catalyst 2020 (OC20)', the canonical version row for 2020, and disambiguation_note confirms S2EF is a split of OC20."
+  },
+  {
+    "src_id": "ds_0522",
+    "src_title": "MC3D-rattled",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0023",
+    "dst_title": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "evidence_note": "Explicitly stated: 'derived from MC3D by adding Gaussian noise to atomic positions'"
+  },
+  {
+    "src_id": "ds_0523",
+    "src_title": "MC3D-random",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0023",
+    "dst_title": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "evidence_note": "Explicitly stated: 'derived from MC3D by randomly reassigning atomic species' and 'taking atomic positions/cell parameters from MC3D subset'"
+  },
+  {
+    "src_id": "ds_0524",
+    "src_title": "MC3D-surface",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0023",
+    "dst_title": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "evidence_note": "Explicitly derived from MC3D bulk crystals per description and source_hints"
+  },
+  {
+    "src_id": "ds_0525",
+    "src_title": "MC3D-cluster",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0023",
+    "dst_title": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "evidence_note": "Explicitly stated: 'nanoclusters cut from random bulk environments in MC3D'"
+  },
+  {
+    "src_id": "ds_0529",
+    "src_title": "GRACE-2L-MPtrj",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0033",
+    "dst_title": "MP trajectory (MPtrj)",
+    "evidence_note": "INCOMING's description and evidence_quote explicitly state it is trained on the Materials Project database of trajectories (i.e., MPtrj)"
+  },
+  {
+    "src_id": "ds_0532",
+    "src_title": "MP-20",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0099",
+    "dst_title": "Materials Project v2018.6.1",
+    "evidence_note": "Official name guess explicitly identifies MP-20 as 'Materials Project v2018.6.1 (MP-20)'; description confirms it is the ≤20-atom subset of that snapshot."
+  },
+  {
+    "src_id": "ds_0543",
+    "src_title": "ICSD-20-HE",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING text states '3,122 energetically unfavorable inorganic crystal structures from ICSD' and evidence_quote confirms it is 'created... to revisit energetically unfavorable structures in the ICSD'; ds_0011 is the canonical base ICSD anchor."
+  },
+  {
+    "src_id": "ds_0558",
+    "src_title": "Materials Project elastic constants",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly states 'elastic properties from the Materials Project' and computes Cij from MP DFT data"
+  },
+  {
+    "src_id": "ds_0563",
+    "src_title": "MP-ALOE",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING description states 'elemental substitution into prototype structures from ICSD and Materials Project'"
+  },
+  {
+    "src_id": "ds_0563",
+    "src_title": "MP-ALOE",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING description states 'elemental substitution into prototype structures from ICSD and Materials Project'"
+  },
+  {
+    "src_id": "ds_0564",
+    "src_title": "MatPES",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly 'sampled from 300K MD trajectories initialized from near-stable Materials Project compounds'"
+  },
+  {
+    "src_id": "ds_0565",
+    "src_title": "RM24 (Random Mixtures 2024)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly generated from stable Materials Project materials using PackMol and ZBL relaxation per evidence_quote and description."
+  },
+  {
+    "src_id": "ds_0567",
+    "src_title": "polyRETRO Balanced Training Set",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0566",
+    "dst_title": "polyRETRO Curated Polymerization Dataset",
+    "evidence_note": "INCOMING explicitly states it is 'a balanced subset of the main curated dataset' and matches ds_0566's four polymerization classes and polyRETRO family; ds_0566 is the only candidate with both polyRETRO family and those exact classes."
+  },
+  {
+    "src_id": "ds_0568",
+    "src_title": "polyRETRO Test Set (Known Polymers)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0566",
+    "dst_title": "polyRETRO Curated Polymerization Dataset",
+    "evidence_note": "INCOMING is explicitly the 'remaining datapoints' after train extraction from the curated dataset; ds_0566 is the only candidate matching 'curated dataset' in title, description, and family"
+  },
+  {
+    "src_id": "ds_0569",
+    "src_title": "polyRETRO ROMP Training Set",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0566",
+    "dst_title": "polyRETRO Curated Polymerization Dataset",
+    "evidence_note": "INCOMING is a ROMP-specific subset (curated + virtual) drawn from the broader polyRETRO Curated Polymerization Dataset, which explicitly includes ROMP class and serves as the foundational curated source per description and family context."
+  },
+  {
+    "src_id": "ds_0571",
+    "src_title": "polyRETRO Addition Language Templates",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0566",
+    "dst_title": "polyRETRO Curated Polymerization Dataset",
+    "evidence_note": "INCOMING states it is 'manually derived from the curated dataset', and ds_0566 is the only candidate labeled 'polyRETRO Curated Polymerization Dataset'"
+  },
+  {
+    "src_id": "ds_0572",
+    "src_title": "polyRETRO Condensation & Click Language Templates",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0566",
+    "dst_title": "polyRETRO Curated Polymerization Dataset",
+    "evidence_note": "INCOMING states templates are 'manually derived from the curated dataset'; ds_0566 is the only candidate named 'polyRETRO Curated Polymerization Dataset' and matches scope as the foundational curated source"
+  },
+  {
+    "src_id": "ds_0575",
+    "src_title": "Matbench JDFT2D (matbench_jdft2d)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicitly stated as Matbench family member; ds_0005 disambiguation_note confirms sub-tasks are SUBSET_OF Matbench"
+  },
+  {
+    "src_id": "ds_0576",
+    "src_title": "Matbench Phonons (matbench_phonons)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicit family_hint='Matbench', source_hints=['Matbench'], and disambiguation_note for ds_0005 confirms matbench_* tasks are SUBSET_OF Matbench"
+  },
+  {
+    "src_id": "ds_0577",
+    "src_title": "matbench_log_kvrh",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0005",
+    "dst_title": "Matbench",
+    "evidence_note": "Explicit family_hint='Matbench', source_hints=['Matbench'], and disambiguation_note confirms Matbench sub-tasks are SUBSET_OF Matbench anchor."
+  },
+  {
+    "src_id": "ds_0584",
+    "src_title": "PI1M dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0441",
+    "dst_title": "PolyInfo Database",
+    "evidence_note": "Explicitly trained on SMILES strings from PolyInfo database per evidence_quote"
+  },
+  {
+    "src_id": "ds_0588",
+    "src_title": "University of Ottawa MOF Subset (HyMARC)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0587",
+    "dst_title": "HyMARC MOF Database",
+    "evidence_note": "INCOMING description explicitly states 'a major constituent subset of the HyMARC database'; evidence_quote lists it as one of four institutional sources comprising HyMARC's 98,695 MOFs."
+  },
+  {
+    "src_id": "ds_0589",
+    "src_title": "Northwestern University MOF Subset (HyMARC)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0587",
+    "dst_title": "HyMARC MOF Database",
+    "evidence_note": "INCOMING description explicitly states 'a key institutional subset [...] within the HyMARC database' and evidence_quote lists '20,156 structures from the Northwestern University Library' as part of HyMARC's composition."
+  },
+  {
+    "src_id": "ds_0590",
+    "src_title": "CoRE MOF Subset (HyMARC)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0587",
+    "dst_title": "HyMARC MOF Database",
+    "evidence_note": "INCOMING description states 'a subset of 5,047 ... included in the HyMARC database'; evidence_quote lists '5047 MOFs from the CoRE database' as one component of HyMARC"
+  },
+  {
+    "src_id": "ds_0591",
+    "src_title": "CSD17",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "Explicitly stated as 'subset of real, experimentally determined MOF structures drawn from the 2017 release of the Cambridge Structural Database'"
+  },
+  {
+    "src_id": "ds_0596",
+    "src_title": "V-8Si-6.5B segmented phase-labeled dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0595",
+    "dst_title": "V-8Si-6.5B experimental microstructure-hardness dataset",
+    "evidence_note": "INCOMING explicitly states it is 'a derived variant of the V-8Si-6.5B dataset'; ds_0595 is the only candidate matching that base dataset"
+  },
+  {
+    "src_id": "ds_0615",
+    "src_title": "Database E",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0614",
+    "dst_title": "Database A",
+    "evidence_note": "explicitly stated as 'concatenated virtual database: A + C' and 'concatenation of Database A and Database C'"
+  },
+  {
+    "src_id": "ds_0615",
+    "src_title": "Database E",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0611",
+    "dst_title": "Database C",
+    "evidence_note": "explicitly stated as 'concatenated virtual database: A + C' and 'concatenation of Database A and Database C'"
+  },
+  {
+    "src_id": "ds_0616",
+    "src_title": "Database F",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0610",
+    "dst_title": "Database B",
+    "evidence_note": "explicitly named in source_hints and description as component"
+  },
+  {
+    "src_id": "ds_0616",
+    "src_title": "Database F",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0612",
+    "dst_title": "Database D",
+    "evidence_note": "explicitly named in source_hints and description as component"
+  },
+  {
+    "src_id": "ds_0620",
+    "src_title": "MIL-53(Al) training and validation pool from ref. 41",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0618",
+    "dst_title": "MIL-53(Al) dataset from ref. 41",
+    "evidence_note": "INCOMING explicitly describes the training/validation portion (50 + 450 configs) of the broader MIL-53(Al) dataset from ref. 41, which ds_0618 represents in full (including test set)"
+  },
+  {
+    "src_id": "ds_0626",
+    "src_title": "Lewis acid-mediated Suzuki-Miyaura dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0623",
+    "dst_title": "Suzuki-Miyaura dataset",
+    "evidence_note": "Explicitly described as a 'specialized Suzuki-Miyaura variant'; 'L-SM' nomenclature denotes Lewis-acid-modified subset of base SM dataset"
+  },
+  {
+    "src_id": "ds_0479",
+    "src_title": "GEOM-DRUGS",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0629",
+    "dst_title": "GEOM",
+    "evidence_note": "GEOM-DRUGS is a published subset of the broader GEOM dataset (per GEOM project documentation and naming convention)"
+  },
+  {
+    "src_id": "ds_0635",
+    "src_title": "hMOF-MOFX Database",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0018",
+    "dst_title": "Hypothetical MOF Database (hMOF)",
+    "evidence_note": "Explicitly built on hMOFs; evidence_quote and description confirm derivation from hMOF for gas adsorption evaluation"
+  },
+  {
+    "src_id": "ds_0636",
+    "src_title": "CoRE-MOFX Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0323",
+    "dst_title": "CoRE-MOFs database",
+    "evidence_note": "INCOMING source_hints and description explicitly state derivation from 'CoRE MOF'; ds_0323 is the canonical base CoRE-MOF dataset with alias 'CoRE MOF'"
+  },
+  {
+    "src_id": "ds_0637",
+    "src_title": "CoRE-MAP Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0323",
+    "dst_title": "CoRE-MOFs database",
+    "evidence_note": "INCOMING explicitly states it uses Computation-Ready Experimental MOFs (i.e., CoREMOF structures) as substrate for GCMC simulation; ds_0323 is the canonical base CoRE-MOF structure database."
+  },
+  {
+    "src_id": "ds_0643",
+    "src_title": "CSD Biogas MOFs",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0217",
+    "dst_title": "Cambridge Structural Database (CSD)",
+    "evidence_note": "INCOMING states 'obtained from the Cambridge Structural Database (CSD)' and describes a curated MOF subset for biogas separation — directly matching ds_0217 as the base CSD source"
+  },
+  {
+    "src_id": "ds_0652",
+    "src_title": "Curated HEA/LEA Classification Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0007",
+    "dst_title": "AFLOW",
+    "evidence_note": "explicitly stated in description and source_hints"
+  },
+  {
+    "src_id": "ds_0652",
+    "src_title": "Curated HEA/LEA Classification Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0651",
+    "dst_title": "LTVC Database",
+    "evidence_note": "explicitly stated in description and source_hints"
+  },
+  {
+    "src_id": "ds_0663",
+    "src_title": "Open Quantum Materials Database (OQMD) v1.0",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "INCOMING explicitly states 'OQMD (v1.0)' and cites it as a distinct version; ds_0003 is the canonical base OQMD anchor per disambiguation_note and granularity."
+  },
+  {
+    "src_id": "ds_0664",
+    "src_title": "Materials Project v2021.05.13",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING explicitly names 'Materials Project (MP) (v2021.05.13)' and family_hint='Materials Project'; ds_0001 is the canonical base anchor with disambiguation_note mandating snapshot links to it."
+  },
+  {
+    "src_id": "ds_0668",
+    "src_title": "ETH Truss Metamaterial Dataset (nonlinear subset)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0667",
+    "dst_title": "ETH Truss Metamaterial Dataset",
+    "evidence_note": "INCOMING states it is 'a subset of the training dataset that contains 383,729 unique structures' drawn from the 'full 965,736-structure dataset'; ds_0667 is the only candidate matching that exact size and description."
+  },
+  {
+    "src_id": "ds_0669",
+    "src_title": "X-Mn-O oxides dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated in evidence_quote: 'This dataset derives from the MP database'"
+  },
+  {
+    "src_id": "ds_0678",
+    "src_title": "OQMD (v1.4)",
+    "relation": "VERSION_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "INCOMING explicitly states 'OQMD (v1.4)' and 'Open Quantum Materials Database v1.4', directly identifying it as a version of the base OQMD family represented by ds_0003"
+  },
+  {
+    "src_id": "ds_0679",
+    "src_title": "MIO Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Source explicitly stated: 'drawn from MP, ICSD, and OQMD v1.4'"
+  },
+  {
+    "src_id": "ds_0679",
+    "src_title": "MIO Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Source explicitly stated: 'drawn from MP, ICSD, and OQMD v1.4'"
+  },
+  {
+    "src_id": "ds_0679",
+    "src_title": "MIO Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Source explicitly stated: 'drawn from MP, ICSD, and OQMD v1.4'"
+  },
+  {
+    "src_id": "ds_0680",
+    "src_title": "TST Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0003",
+    "dst_title": "Open Quantum Materials Database (OQMD)",
+    "evidence_note": "Explicitly extracted exclusively from OQMD v1.5; filtered ternary subset"
+  },
+  {
+    "src_id": "ds_0682",
+    "src_title": "NOMAD Oxide Catalyst Dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0024",
+    "dst_title": "NOMAD",
+    "evidence_note": "Official name guess and family_hint explicitly link to NOMAD; disambiguation_note for ds_0024 mandates SUBSET_OF for such curated challenge datasets."
+  },
+  {
+    "src_id": "ds_0686",
+    "src_title": "DataS, DataH, DataK",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0027",
+    "dst_title": "SuperCon",
+    "evidence_note": "INCOMING description explicitly states 'subsets of superconducting materials drawn from the broader SuperCon corpus'; ds_0027 is the canonical base SuperCon dataset"
+  },
+  {
+    "src_id": "ds_0687",
+    "src_title": "DataG",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0027",
+    "dst_title": "SuperCon",
+    "evidence_note": "INCOMING description explicitly states 'a rigorously cleaned and curated subset of the SuperCon dataset'; disambiguation_note for ds_0027 confirms subsets should be SUBSET_OF."
+  },
+  {
+    "src_id": "ds_0696",
+    "src_title": "50 ns MD Dataset (polymer electrolytes)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0695",
+    "dst_title": "5 ns MD Dataset (polymer electrolytes)",
+    "evidence_note": "Explicitly stated: 'same initial configurations as corresponding 5 ns runs'; smaller size (117 vs 876) and longer simulation time confirms it is a converged subset of the same campaign."
+  },
+  {
+    "src_id": "ds_0703",
+    "src_title": "MP-Is Metal",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'a binary classification subset of the Materials Project'"
+  },
+  {
+    "src_id": "ds_0704",
+    "src_title": "MP-Gap (MP-BG)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING description states 'A subset of the Materials Project'; source_hints include 'Materials Project'; disambiguation_note for ds_0001 requires subsets to be CHILD_OF"
+  },
+  {
+    "src_id": "ds_0705",
+    "src_title": "MP-E-Form (MP-FE)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING description explicitly states 'A subset of the Materials Project'"
+  },
+  {
+    "src_id": "ds_0542",
+    "src_title": "ICDD-20",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0706",
+    "dst_title": "ICDD-PDF",
+    "evidence_note": "ICDD-20 is explicitly a subset of ICDD-PDF per its name and description (1,000 experimental PXRD patterns from ICDD database)"
+  },
+  {
+    "src_id": "ds_0708",
+    "src_title": "MP-ternary",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'subset of ternary alloy structures extracted from the Materials Project database'; evidence_quote cites 'Materials Project (MP-ternary)'"
+  },
+  {
+    "src_id": "ds_0715",
+    "src_title": "ICSD (2021)",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING explicitly describes itself as 'the 2021 snapshot of the Inorganic Crystal Structure Database'; ds_0011 is the canonical base ICSD entry with matching family and aliases."
+  },
+  {
+    "src_id": "ds_0724",
+    "src_title": "CoRE MOF 2019 v1.1.2",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0218",
+    "dst_title": "CoRE MOF 2019 database",
+    "evidence_note": "v1.1.2 is a specific patch version/snapshot of the CoRE MOF 2019 release"
+  },
+  {
+    "src_id": "ds_0729",
+    "src_title": "GDB-1750",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0728",
+    "dst_title": "GDB-17",
+    "evidence_note": "Explicitly stated as '50-million-molecule subset of GDB-17'"
+  },
+  {
+    "src_id": "ds_0735",
+    "src_title": "BETE-NET α²F(ω) Database",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly selected from Materials Project based on stability criteria; DFT recalculated for α²F(ω) using QE"
+  },
+  {
+    "src_id": "ds_0744",
+    "src_title": "HTA-curated vinyl polymerization dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0672",
+    "dst_title": "USPTO (1976–2016)",
+    "evidence_note": "Explicitly derived from USPTO (1976–2016); evidence_quote and description confirm provenance"
+  },
+  {
+    "src_id": "ds_0751",
+    "src_title": "AFLOW Crystallographic Prototypes Database",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0007",
+    "dst_title": "AFLOW",
+    "evidence_note": "INCOMING description states it is 'the AFLOW database of crystallographic prototypes'; ds_0007 is the canonical AFLOW base database per disambiguation_note and aliases."
+  },
+  {
+    "src_id": "ds_0554",
+    "src_title": "Crystalium surface energy dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0752",
+    "dst_title": "Crystalium database",
+    "evidence_note": "Crystalium surface energy dataset is a surface-structure subset of the broader Crystalium project"
+  },
+  {
+    "src_id": "ds_0553",
+    "src_title": "Crystalium grain boundary dataset",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0752",
+    "dst_title": "Crystalium database",
+    "evidence_note": "Crystalium grain boundary dataset is a grain-boundary-structure subset of the broader Crystalium project"
+  },
+  {
+    "src_id": "ds_0761",
+    "src_title": "OMOL25-train4M",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0270",
+    "dst_title": "Open Molecules 2025 (OMol25)",
+    "evidence_note": "Explicitly stated in evidence_quote: 'OMOL25-train4M ... itself contains a randomly selected subset of 4 million structures from the whole OMOL25 data set.'"
+  },
+  {
+    "src_id": "ds_0762",
+    "src_title": "OMOL-1k-MD",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0270",
+    "dst_title": "Open Molecules 2025 (OMol25)",
+    "evidence_note": "Evidence_quote explicitly states '1000 arbitrarily chosen neutral closed shell molecular systems from the OMOL25 dataset'; family_hint and source_hints confirm OMOL25 provenance."
+  },
+  {
+    "src_id": "ds_0772",
+    "src_title": "Expanded multi-system BMG dataset (Zr/Cu/ZrCu/Ni/Ti)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0767",
+    "dst_title": "Zr-based BMGs",
+    "evidence_note": "Explicitly stated as base: 'added to the Zr dataset'"
+  },
+  {
+    "src_id": "ds_0772",
+    "src_title": "Expanded multi-system BMG dataset (Zr/Cu/ZrCu/Ni/Ti)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0768",
+    "dst_title": "Ti-based BMGs",
+    "evidence_note": "Explicitly listed component: '4 Ti-based BMG compositions'"
+  },
+  {
+    "src_id": "ds_0773",
+    "src_title": "MPStability (≤4 atoms/unit cell, bandgap >0.5 eV for 4-atom cells)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING evidence_quote: 'all materials in MaterialsProject that have 4 atoms or less in the unit cell... We call this dataset the MPStability dataset.'"
+  },
+  {
+    "src_id": "ds_0796",
+    "src_title": "C2H6O2 decomposition network",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0794",
+    "dst_title": "GAME-Net training dataset",
+    "evidence_note": "Explicitly stated as contributing intermediates/TSs to GAME-Net-UQ *in addition to* the GAME-Net training dataset; description confirms it expands beyond the base GAME-Net molecules."
+  },
+  {
+    "src_id": "ds_0798",
+    "src_title": "MP18-AoI / MP21-AoI",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly extracted from MP18 and MP21, which are snapshots of Materials Project; disambiguation_note for ds_0001 requires subsets to be CHILD_OF"
+  },
+  {
+    "src_id": "ds_0801",
+    "src_title": "CatApp–MP Fused Benchmark",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0282",
+    "dst_title": "Catalysis-Hub.org",
+    "evidence_note": "Explicitly fuses CatApp adsorption energies (evidence_quote: '936 CatApp DFT adsorption energies')"
+  },
+  {
+    "src_id": "ds_0801",
+    "src_title": "CatApp–MP Fused Benchmark",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly fuses MP bulk descriptors (evidence_quote: 'bulk descriptors from the Materials Project')"
+  },
+  {
+    "src_id": "ds_0802",
+    "src_title": "Materials Project (250-structure benchmark)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING states 'curated heterogeneous subset... drawn from the Materials Project database'"
+  },
+  {
+    "src_id": "ds_0808",
+    "src_title": "Materials Project Battery Explorer",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING evidence_quote explicitly states 'a curated subset of the Materials Project'"
+  },
+  {
+    "src_id": "ds_0810",
+    "src_title": "ICGM",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0133",
+    "dst_title": "StarryData2 (SD2)",
+    "evidence_note": "Explicitly built from filtered Starrydata2 entries + manual literature extraction"
+  },
+  {
+    "src_id": "ds_0811",
+    "src_title": "Zincblende subset (Materials Project v2022)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly described as 'Zincblende subset (Materials Project v2022)' and 'selected from Materials Project v2022'; ds_0001 is the canonical base anchor per disambiguation_note requiring subsets to be CHILD_OF base"
+  },
+  {
+    "src_id": "ds_0812",
+    "src_title": "Rock Salt subset (Materials Project v2022)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly described as 'filtered subset of ... Materials Project v2022'; ds_0001 is the canonical base database per disambiguation_note."
+  },
+  {
+    "src_id": "ds_0813",
+    "src_title": "Wurtzite subset (Materials Project v2022)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0399",
+    "dst_title": "Materials Project v2022",
+    "evidence_note": "INCOMING's official_name_guess, family_hint, source_hints, and description all explicitly reference 'Materials Project v2022' as the source database."
+  },
+  {
+    "src_id": "ds_0814",
+    "src_title": "Perovskite subset (Materials Project v2022)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated as 'filtered subset [...] from Materials Project v2022'"
+  },
+  {
+    "src_id": "ds_0815",
+    "src_title": "Materials Project Charged-Density Corpus (subMP_12k_charged)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated: 'curated subset... derived from 4145 parent MP structures'; evidence_quote confirms 'derived from the Materials Project'"
+  },
+  {
+    "src_id": "ds_0829",
+    "src_title": "Zhang2024-SHC",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Crystal structures sourced from Materials Project per evidence_quote"
+  },
+  {
+    "src_id": "ds_0829",
+    "src_title": "Zhang2024-SHC",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "Crystal structures sourced from ICSD per evidence_quote"
+  },
+  {
+    "src_id": "ds_0831",
+    "src_title": "BVEL13k",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0830",
+    "dst_title": "LiTraj",
+    "evidence_note": "Explicitly stated as 'Subset of LiTraj'; LiTraj's canonical_description names 'BVEL13k' as a constituent component."
+  },
+  {
+    "src_id": "ds_0832",
+    "src_title": "nebBVSE122k",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0830",
+    "dst_title": "LiTraj",
+    "evidence_note": "Explicitly stated as 'subset of LiTraj' and confirmed by LiTraj's canonical_description listing 'nebBVSE122k' as one of its components."
+  },
+  {
+    "src_id": "ds_0833",
+    "src_title": "nebDFT2k",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0830",
+    "dst_title": "LiTraj",
+    "evidence_note": "Explicitly named as a constituent subset in LiTraj's canonical_description"
+  },
+  {
+    "src_id": "ds_0834",
+    "src_title": "MPLiTrj",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0830",
+    "dst_title": "LiTraj",
+    "evidence_note": "INCOMING description explicitly states 'Subset of LiTraj' and matches the 929,066 configuration count in LiTraj's canonical_description"
+  },
+  {
+    "src_id": "ds_0835",
+    "src_title": "ICSD subset (1000 ordered structures)",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0011",
+    "dst_title": "Inorganic Crystal Structure Database (ICSD)",
+    "evidence_note": "INCOMING states 'randomly selected 1000 ordered structures from the Inorganic Crystal Structure Database (ICSD)'; ds_0011 is the canonical base ICSD entry with disambiguation_note confirming such selections are SUBSET_OF."
+  },
+  {
+    "src_id": "ds_0836",
+    "src_title": "MP-r2SCAN",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly parsed from Materials Project's r2SCAN relaxation trajectories"
+  },
+  {
+    "src_id": "ds_0836",
+    "src_title": "MP-r2SCAN",
+    "relation": "SNAPSHOT_OF",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Dated March 2024 extraction of r2SCAN data from MP"
+  },
+  {
+    "src_id": "ds_0840",
+    "src_title": "Ricci et al. thermoelectric dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly states band structures sourced from Materials Project and processed with BoltzTraP"
+  },
+  {
+    "src_id": "ds_0841",
+    "src_title": "Alexandria-HP (0–150 GPa)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0004",
+    "dst_title": "Alexandria",
+    "evidence_note": "Explicitly generated by relaxing Alexandria structures under pressure; source_hints and family_hint confirm provenance"
+  },
+  {
+    "src_id": "ds_0842",
+    "src_title": "OMat24–MPtrj–subsampled Alexandria (OAM)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly named as 'OMAT' in evidence_quote and official_name_guess"
+  },
+  {
+    "src_id": "ds_0842",
+    "src_title": "OMat24–MPtrj–subsampled Alexandria (OAM)",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0118",
+    "dst_title": "subsampled Alexandria (sAlex)",
+    "evidence_note": "Explicitly named as 'subsampled ALEXANDRIA' in evidence_quote and 'sAlex' in subset_or_split/source_hints"
+  },
+  {
+    "src_id": "ds_0844",
+    "src_title": "MACE-MP10",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "Explicitly stated: 'trained on a subset of the Materials Project database'"
+  },
+  {
+    "src_id": "ds_0582",
+    "src_title": "MACE-Unary-PBE-0",
+    "relation": "SUBSET_OF",
+    "dst_id": "ds_0845",
+    "dst_title": "MACE-OMAT",
+    "evidence_note": "ds_0582 canonical_description states it is 'a curated development subset of OMat24'"
+  },
+  {
+    "src_id": "ds_0848",
+    "src_title": "DPA2-MPTrj",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0033",
+    "dst_title": "MP trajectory (MPtrj)",
+    "evidence_note": "Description explicitly states 'trained on the Materials Project trajectory dataset (mptrj)'"
+  },
+  {
+    "src_id": "ds_0850",
+    "src_title": "DPA3-OMAT",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0009",
+    "dst_title": "Open Materials 2024 (OMat24)",
+    "evidence_note": "Explicitly stated: 'trained on the OMAT dataset (referred to as omat24)'"
+  },
+  {
+    "src_id": "ds_0851",
+    "src_title": "Materials Project CCA4 Electronic Transport Dataset",
+    "relation": "DERIVED_FROM",
+    "dst_id": "ds_0001",
+    "dst_title": "Materials Project",
+    "evidence_note": "INCOMING states 'curated subset of the Materials Project database' and 'obtained from the Materials Project Contributed Database'; disambiguation_note of ds_0001 confirms subsets must be CHILD_OF."
+  }
+]

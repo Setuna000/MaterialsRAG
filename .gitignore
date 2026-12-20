@@ -1,0 +1,36 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local run caches & temporary outputs
+.cache/
+outputs/
+*.log
+*.tmp
+
+# Raw PDFs (avoid committing large/copyrighted literature PDFs)
+*.pdf
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

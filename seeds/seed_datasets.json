@@ -1,0 +1,518 @@
+[
+  {
+    "entity_id": "ds_0001",
+    "canonical_title": "Materials Project",
+    "family": "Materials Project",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Materials Project",
+      "MP",
+      "MP database",
+      "Materials Project Database",
+      "The Materials Project"
+    ],
+    "canonical_description": "Large-scale open-access database of DFT-computed inorganic crystalline materials (>150,000 structures) providing formation energies, energy above hull, band gaps, elastic/dielectric tensors, and thermodynamic stability data.",
+    "disambiguation_note": "Base database only. Specific subsets (MP-20, MPtrj, MP-20-Charge) and dated snapshots (MP-2018.6.1, MP v2023.11.1) must be CHILD_OF, not EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0002",
+    "canonical_title": "JARVIS",
+    "family": "JARVIS",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "JARVIS",
+      "JARVIS database",
+      "Joint Automated Repository for Various Integrated Simulations"
+    ],
+    "canonical_description": "NIST open-access computational materials repository integrating DFT, force-field, and machine-learning datasets across 3D bulk, 2D, and defect materials for high-throughput screening and property prediction.",
+    "disambiguation_note": "Base repository. Distinct subsets such as JARVIS-DFT, JARVIS-2D, JARVIS-3D, JARVIS-FF, JARVIS-ALIGNN, and JARVIS-Leaderboard should be linked via SUBSET_OF or DERIVED_FROM.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0003",
+    "canonical_title": "Open Quantum Materials Database (OQMD)",
+    "family": "Open Quantum Materials Database (OQMD)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Open Quantum Materials Database (OQMD)",
+      "Open Quantum Materials Database",
+      "OQMD",
+      "OQMD database"
+    ],
+    "canonical_description": "High-throughput DFT database of over 400,000+ inorganic compounds containing crystal structures, formation energies, convex hull stabilities, and electronic band gaps.",
+    "disambiguation_note": "Base computational database. Curated subsets such as OQMD-EXP (experimental formation energies) or OQMD-ICSD must be CHILD_OF (SUBSET_OF), not EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0004",
+    "canonical_title": "Alexandria",
+    "family": "Alexandria",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Alexandria",
+      "Alexandria Database",
+      "Alexandria dataset",
+      "Alexandria materials database"
+    ],
+    "canonical_description": "Open high-throughput DFT materials database containing hundreds of thousands of 3D, 2D, and 1D inorganic crystal structures computed with PBE, PBEsol, and SCAN functionals.",
+    "disambiguation_note": "Base database. Filtered subsets (sAlexandria / sAlex) and combined datasets (Alex-MP-20, Alex-MP-ICSD) must be SUBSET_OF or DERIVED_FROM, not EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0005",
+    "canonical_title": "Matbench",
+    "family": "Matbench",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Matbench",
+      "Matbench benchmark",
+      "Matbench v0.1"
+    ],
+    "canonical_description": "Standardized automated machine-learning benchmark suite of 13 curated computational and experimental solid-state material property prediction tasks (band gap, formation energy, elastic moduli, dielectric, perovskites, etc.).",
+    "disambiguation_note": "Suite-level benchmark. Individual sub-tasks (matbench_perovskites, matbench_expt_gap, matbench_dielectric, etc.) and MatBench Discovery are CHILD_OF (SUBSET_OF / DERIVED_FROM).",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0006",
+    "canonical_title": "QM9",
+    "family": "QM9",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "QM9",
+      "QM9 dataset",
+      "GDB-9",
+      "QM9 benchmark"
+    ],
+    "canonical_description": "Quantum chemistry benchmark of ~134,000 small organic molecules (up to 9 heavy C/N/O/F atoms) with DFT-computed equilibrium 3D geometries and 12–19 geometric, energetic, electronic, and thermodynamic properties.",
+    "disambiguation_note": "Distinct molecular benchmark; do not merge with QM7, QM7b, QM8, or QMugs.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0007",
+    "canonical_title": "AFLOW",
+    "family": "AFLOW",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "AFLOW",
+      "AFLOWLIB",
+      "AFLOW Library",
+      "AFLOW database",
+      "Automatic FLOW for Materials Discovery"
+    ],
+    "canonical_description": "Large-scale open repository of high-throughput ab initio (DFT) calculated inorganic crystal structures and electronic, thermal, mechanical, and thermodynamic properties.",
+    "disambiguation_note": "Base repository. Subsets like AFLOW-ICSD or AFLOW-CHULL should be SUBSET_OF; distinct releases like AFLOW2 should be VERSION_OF if explicitly versioned.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0008",
+    "canonical_title": "MD17",
+    "family": "MD17",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "MD17",
+      "MD17 dataset",
+      "MD-17"
+    ],
+    "canonical_description": "Ab initio molecular dynamics (AIMD) trajectory benchmark of small organic molecules (e.g., aspirin, ethanol, uracil, benzene) with DFT energies and atomic forces for training machine learning force fields.",
+    "disambiguation_note": "Revised version rMD17 (revised MD17) and MD22 are distinct VERSION_OF or separate benchmarks—do not merge rMD17 or MD22 as EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0009",
+    "canonical_title": "Open Materials 2024 (OMat24)",
+    "family": "Open Materials 2024 (OMat24)",
+    "granularity_tags": ["base", "version"],
+    "is_family_anchor": false,
+    "version": "24",
+    "subset": null,
+    "aliases": [
+      "Open Materials 2024 (OMat24)",
+      "Open Materials 2024",
+      "OMat24",
+      "OMat24 dataset"
+    ],
+    "canonical_description": "Large-scale Meta FAIR inorganic materials dataset (>100M DFT PBE/PBE+U single-point energies, forces, and stresses across equilibrium and non-equilibrium configurations) for pretraining universal ML interatomic potentials.",
+    "disambiguation_note": "Development subsets such as OMat24-1M or Rattled/AIMD splits are SUBSET_OF OMat24, not EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0010",
+    "canonical_title": "GNoME",
+    "family": "GNoME",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "GNoME",
+      "GNoME dataset",
+      "Graph Networks for Materials Exploration",
+      "Graph Networks for Materials Science (GNoME)"
+    ],
+    "canonical_description": "DeepMind dataset of ~2.2 million predicted inorganic crystals (including ~381,000 thermodynamically stable structures) discovered via graph neural networks and validated by DFT calculations.",
+    "disambiguation_note": "Filtered splits (e.g., 381k stable subset or r2SCAN subset) should be SUBSET_OF if explicitly named as a separate benchmark.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0011",
+    "canonical_title": "Inorganic Crystal Structure Database (ICSD)",
+    "family": "Inorganic Crystal Structure Database (ICSD)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Inorganic Crystal Structure Database (ICSD)",
+      "Inorganic Crystal Structure Database",
+      "ICSD",
+      "ICSD database"
+    ],
+    "canonical_description": "Authoritative curated database of experimentally determined and peer-reviewed inorganic crystal structures, widely used for structural prototypes, synthesizability validation, and crystallographic analysis.",
+    "disambiguation_note": "Experimental crystal structure database. Derived subsets like OQMD-ICSD, AFLOW-ICSD, or Alex-MP-ICSD are DERIVED_FROM / SUBSET_OF, not EXACT_SAME.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0012",
+    "canonical_title": "Wang-Botti-Marques (WBM) Dataset",
+    "family": "Wang-Botti-Marques (WBM) Dataset",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Wang-Botti-Marques (WBM) Dataset",
+      "WBM",
+      "WBM dataset",
+      "WBM test set",
+      "Wang-Botti-Marques dataset"
+    ],
+    "canonical_description": "Dataset of ~257,000 DFT-computed inorganic crystal structures generated by iterative elemental substitution of Materials Project prototypes, widely used as an out-of-distribution test set (e.g., in Matbench Discovery).",
+    "disambiguation_note": "Standalone benchmark dataset (often paired with Matbench Discovery); keep distinct from Materials Project and Matbench.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0013",
+    "canonical_title": "Crystallography Open Database (COD)",
+    "family": "Crystallography Open Database (COD)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Crystallography Open Database (COD)",
+      "Crystallography Open Database",
+      "COD",
+      "COD database"
+    ],
+    "canonical_description": "Open-access collection of experimentally determined crystal structures covering inorganic, organic, metal-organic, and mineral compounds in CIF format.",
+    "disambiguation_note": "Experimental open database; keep distinct from Predicted Crystallography Open Database (PCOD) and ICSD.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0014",
+    "canonical_title": "Open Catalyst Project (OC)",
+    "family": "Open Catalyst Project (OC)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": true,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Open Catalyst Project (OC)",
+      "Open Catalyst Project",
+      "Open Catalyst",
+      "OCP"
+    ],
+    "canonical_description": "Umbrella family of large-scale DFT catalysis datasets for adsorbate-surface interactions, relaxation trajectories, energies, and forces in heterogeneous and electrocatalysis.",
+    "disambiguation_note": "FAMILY ANCHOR ONLY: Concrete releases OC20 (Open Catalyst 2020), OC22 (Open Catalyst 2022, oxide electrocatalysts), OC25 (Open Catalyst 2025), and splits (S2EF/IS2RE/OC20-2M) MUST be created as separate VERSION_OF / SUBSET_OF child rows—NEVER merge OC20/OC22/OC25 into this row or into each other.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0015",
+    "canonical_title": "Computational 2D Materials Database (C2DB)",
+    "family": "Computational 2D Materials Database (C2DB)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Computational 2D Materials Database (C2DB)",
+      "C2DB (Computational 2D Materials Database)",
+      "Computational 2D Materials Database",
+      "C2DB"
+    ],
+    "canonical_description": "High-throughput DFT database of two-dimensional (2D) monolayer materials containing structural, thermodynamic, elastic, piezoelectric, magnetic, and electronic band properties.",
+    "disambiguation_note": "Keep distinct from 2Dmatpedia and Materials Cloud 2D (MC2D).",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0016",
+    "canonical_title": "Dataset of Solution-based Inorganic Materials Synthesis Recipes",
+    "family": "Dataset of Solution-based Inorganic Materials Synthesis Recipes",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Dataset of Solution-based Inorganic Materials Synthesis Recipes",
+      "Dataset of solution-based inorganic materials synthesis procedures",
+      "Dataset of solution-based inorganic materials synthesis procedures (Wang et al.)",
+      "Solution-based inorganic synthesis dataset"
+    ],
+    "canonical_description": "Text-mined dataset of solution-based inorganic material synthesis recipes/procedures extracted from peer-reviewed literature (Wang et al., 2022), capturing precursors, targets, solvents, and reaction conditions.",
+    "disambiguation_note": "Keep distinct from solid-state synthesis recipe datasets (Kononova et al.) and zeolite synthesis datasets (ZeoSyn).",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0017",
+    "canonical_title": "Experimental Formation Energy (EFE)",
+    "family": "Experimental Formation Energy (EFE)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Experimental Formation Energy (EFE)",
+      "EFE",
+      "EFE dataset"
+    ],
+    "canonical_description": "Standard benchmark compilation of experimentally measured formation enthalpies/energies for inorganic compounds (often packaged in automatminer/matminer benchmarks) used to evaluate formation energy predictors and DFT corrections.",
+    "disambiguation_note": "STRICT DISAMBIGUATION: Do NOT merge Kingsbury Experimental Formation Energy (KEFE), OQMD-EXP, or paper-specific experimental enthalpy sets into EFE unless explicitly named EFE.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0018",
+    "canonical_title": "Hypothetical MOF Database (hMOF)",
+    "family": "Hypothetical MOF Database (hMOF)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Hypothetical MOF Database (hMOF)",
+      "High-throughput MOF Database (HMOF)",
+      "hMOF",
+      "hMOF dataset",
+      "Hypothetical Metal-Organic Framework Database"
+    ],
+    "canonical_description": "Computational library of >130,000 hypothetical metal-organic framework (MOF) crystal structures (Wilmer et al.) with pore geometry descriptors and simulated gas adsorption isotherms (CO2, CH4, H2, etc.).",
+    "disambiguation_note": "Canonical expansion of hMOF is Hypothetical MOF (not High-throughput MOF); original CSV alias kept for compatibility. Distinct from CoRE-MOF and QMOF.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0019",
+    "canonical_title": "Hybrid Organic-Inorganic Perovskite (HOIP) Dataset",
+    "family": "Hybrid Organic-Inorganic Perovskite (HOIP) Dataset",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Hybrid Organic-Inorganic Perovskite (HOIP) Dataset",
+      "HOIP Dataset (Hybrid Organic–Inorganic Perovskite)",
+      "HOIP dataset",
+      "HOIP"
+    ],
+    "canonical_description": "DFT computational dataset of hybrid organic-inorganic perovskite crystal structures (Kim et al., 2017) providing atomic structures, band gaps, dielectric constants, and atomization/formation energies.",
+    "disambiguation_note": "Computational DFT crystal dataset; keep strictly separate from the experimental device-level Perovskite Database (Jacobsson et al.) and matbench_perovskites.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0020",
+    "canonical_title": "Kingsbury Experimental Formation Energy (KEFE)",
+    "family": "Kingsbury Experimental Formation Energy (KEFE)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Kingsbury Experimental Formation Energy (KEFE)",
+      "KEFE",
+      "expt formation enthalpy kingsbury dataset",
+      "Kingsbury experimental formation enthalpy dataset"
+    ],
+    "canonical_description": "Curated structure-mapped dataset of experimentally measured formation enthalpies compiled by Kingsbury et al. from thermochemical tables, linked to crystal structures for DFT functional benchmarking and multi-fidelity ML.",
+    "disambiguation_note": "Keep strictly distinct from generic EFE, OQMD-EXP, and Kingsbury Experimental Bandgap (KEB).",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0021",
+    "canonical_title": "Ko2020",
+    "family": "Ko2020",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Ko2020",
+      "Ko2020 dataset",
+      "4G-HDNNP benchmark dataset",
+      "Ko et al. 2020 dataset"
+    ],
+    "canonical_description": "Benchmark dataset (Ko et al., 2020/2021) for testing non-local charge transfer and long-range electrostatics in ML interatomic potentials, covering C10H2/C10H3+ chains, Na8Cl8+/Na9Cl8 clusters, Ag3 trimers, and Au2-MgO surfaces.",
+    "disambiguation_note": "Specialized MLIP electrostatics benchmark (4G-HDNNP); keep distinct from MD17 and QM9.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0022",
+    "canonical_title": "MaScQA",
+    "family": "MaScQA",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "MaScQA",
+      "MaScQA benchmark",
+      "MaScQA dataset",
+      "Materials Science Question Answering"
+    ],
+    "canonical_description": "Graduate-level question-answering benchmark (sourced from GATE exams) evaluating large language models on conceptual understanding, numerical calculation, and reasoning in materials science and metallurgical engineering.",
+    "disambiguation_note": "LLM QA benchmark; keep distinct from MatBookQA and MatSciInstruct.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0023",
+    "canonical_title": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "family": "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Materials Cloud Three-Dimensional Crystals Database (MC3D)",
+      "Materials Cloud 3D Crystals (MC3D)",
+      "MC3D",
+      "MC3D dataset",
+      "MC3D database"
+    ],
+    "canonical_description": "Curated, AiiDA-managed DFT database of experimentally sourced 3D inorganic stoichiometric crystals hosted on Materials Cloud, with consistent Quantum ESPRESSO relaxed structures, energies, forces, and stresses.",
+    "disambiguation_note": "Keep distinct from Materials Cloud 2D (MC2D) and Materials Cloud platform in general.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0024",
+    "canonical_title": "NOMAD",
+    "family": "NOMAD",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "NOMAD",
+      "NOMAD Archive",
+      "NOMAD Repository",
+      "Novel Materials Discovery"
+    ],
+    "canonical_description": "FAIR-compliant open repository and normalized archive of millions of ab initio computational materials science simulations across diverse DFT codes, chemistries, and calculation settings.",
+    "disambiguation_note": "Specific challenge subsets (e.g., NOMAD 2018 Kaggle transparent conductors) should be SUBSET_OF / VERSION_OF.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0025",
+    "canonical_title": "PBE MDR Phonon Dataset",
+    "family": "PBE MDR Phonon Dataset",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "PBE MDR Phonon Dataset",
+      "MDR Phonon Database",
+      "MDR Phonon",
+      "Togo PhononDB",
+      "PhononDB-PBE"
+    ],
+    "canonical_description": "NIMS Materials Data Repository (MDR) phonon calculation database (~10,000+ inorganic crystals computed at PBE/PBEsol DFT level via Phonopy) providing harmonic force constants, phonon dispersions, and vibrational thermal properties.",
+    "disambiguation_note": "Distinct phonon calculation benchmark; PBEsol variant can be linked as VERSION_OF / SIBLING_VERSION if explicitly distinguished.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0026",
+    "canonical_title": "Perovskite Database",
+    "family": "Perovskite Database",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "Perovskite Database",
+      "The Perovskite Database",
+      "Perovskite Database Project",
+      "PSC database built by Jacobsson et al.",
+      "Jacobsson Perovskite Solar Cell Database"
+    ],
+    "canonical_description": "Open FAIR database (Jacobsson et al., Nature Energy 2022) of >42,400 literature-extracted experimental metal-halide perovskite solar cell devices with fabrication protocols, compositions, and photovoltaic metrics (PCE, Voc, Jsc, stability).",
+    "disambiguation_note": "Experimental PSC device database; keep strictly separate from computational HOIP dataset, matbench_perovskites, and Perov-5.",
+    "doc_count": 0,
+    "is_seed": true
+  },
+  {
+    "entity_id": "ds_0027",
+    "canonical_title": "SuperCon",
+    "family": "SuperCon",
+    "granularity_tags": ["base"],
+    "is_family_anchor": false,
+    "version": null,
+    "subset": null,
+    "aliases": [
+      "SuperCon",
+      "SuperCon database",
+      "NIMS SuperCon",
+      "SuperCon dataset"
+    ],
+    "canonical_description": "NIMS experimental superconductor database containing tens of thousands of chemical compositions and experimentally measured superconducting critical temperatures (Tc) for training superconductivity prediction models.",
+    "disambiguation_note": "Curated subsets (e.g., SuperCon-3DSC structure-matched subset) should be DERIVED_FROM / SUBSET_OF.",
+    "doc_count": 0,
+    "is_seed": true
+  }
+]
